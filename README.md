@@ -24,12 +24,14 @@
 
 ## Install
 
-SerenBlock is not on the Chrome Web Store yet. To install it from source (Chrome 121 or newer):
+SerenBlock is not on the Chrome Web Store yet. To install it by hand (Chrome 121 or newer):
 
-1. Click **Code → Download ZIP** above and extract it, or clone this repository.
+1. Download the zip from the [latest release](https://github.com/manojkushwah10/serenblock/releases/latest) and extract it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and choose the folder that contains `manifest.json`.
+3. Click **Load unpacked** and choose the extracted folder (the one that contains `manifest.json`). Keep that folder: Chrome loads the extension from it.
 4. Reload the tabs you already have open.
+
+An extension installed this way does not update itself, so check the releases page for new versions.
 
 Remove other ad blockers first. Chrome shares one rule limit between all extensions, so running two can leave some lists switched off.
 
