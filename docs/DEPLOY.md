@@ -37,7 +37,7 @@ Iske upar UX features: per-site pause, element picker, custom domain block, stat
 | 14 | **YouTube ka pehla surakshaa-star chal hi nahi raha tha** (original code, v2.1, v2.2 — sab me). Chrome ek page me har file ek hi baar chalata hai; `scriptlets-cleanup.js` pehle shard ke baad library delete kar deta tha, to jis site ke rules 2+ shards me the wahan baaki shards bekaar the. | YouTube ad data hatta nahi tha, sirf `youtube.js` ka skip/mute kaam karta tha; kai aur sites bhi | Library ab page ke pehle script se theek pehle hatti hai (v2.3.0). Asli YouTube par jaancha. |
 | 13 | `youtube-nocookie.com` embeds par YouTube logic nahi | Embedded ads | Match me joda |
 
-**Jaan-boojhkar nahi badla**: scriptlet library (third-party, GPL) waisi ki waisi; UI ka design.
+**Jaan-boojhkar nahi badla**: scriptlet library (third-party, GPL) waisi ki waisi.
 
 ## 3. Verify kaise kiya
 
