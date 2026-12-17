@@ -1,0 +1,163 @@
+{
+ "appName": {
+  "message": "SerenBlock: Pemblokir Iklan, Pop-up & Banner Cookie"
+ },
+ "appDesc": {
+  "message": "Memblokir iklan, pelacak, pop-up, banner cookie, dan iklan YouTube. Gratis, tanpa pelacakan."
+ },
+ "cmdToggle": {
+  "message": "Jeda atau lanjutkan SerenBlock di situs ini"
+ },
+ "cmdPick": {
+  "message": "Pilih elemen untuk diblokir"
+ },
+ "menuPick": {
+  "message": "Blokir elemen di halaman ini…"
+ },
+ "menuPause": {
+  "message": "Jeda / lanjutkan SerenBlock di situs ini"
+ },
+ "menuDash": {
+  "message": "Buka setelan SerenBlock"
+ },
+ "titleOff": {
+  "message": "SerenBlock — nonaktif"
+ },
+ "titleOn": {
+  "message": "SerenBlock — memblokir iklan"
+ },
+ "titlePaused": {
+  "message": "SerenBlock — dijeda di situs ini"
+ },
+ "twitchCover": {
+  "message": "Iklan dibisukan oleh SerenBlock. Siaran akan segera kembali."
+ },
+ "p_tag": {
+  "message": "Menjelajah tenang tanpa iklan"
+ },
+ "p_masterTitle": {
+  "message": "Aktifkan atau nonaktifkan SerenBlock"
+ },
+ "p_onTitle": {
+  "message": "Perlindungan aktif"
+ },
+ "p_onSub": {
+  "message": "Iklan dan pop-up sedang diblokir"
+ },
+ "p_offTitle": {
+  "message": "Perlindungan nonaktif"
+ },
+ "p_offSub": {
+  "message": "Aktifkan untuk memblokir iklan di mana saja"
+ },
+ "p_pausedTitle": {
+  "message": "Dijeda di situs ini"
+ },
+ "p_pausedSub": {
+  "message": "Iklan diizinkan di situs ini"
+ },
+ "p_stPage": {
+  "message": "Diblokir di halaman ini"
+ },
+ "p_stYt": {
+  "message": "Iklan YouTube dilewati"
+ },
+ "p_stTotal": {
+  "message": "Total diblokir"
+ },
+ "p_siteTitle": {
+  "message": "Blokir iklan di situs ini"
+ },
+ "p_siteOn": {
+  "message": "Memblokir iklan di situs ini"
+ },
+ "p_thisPage": {
+  "message": "Halaman ini"
+ },
+ "p_notHere": {
+  "message": "Tidak tersedia di halaman browser"
+ },
+ "p_pick": {
+  "message": "Blokir elemen"
+ },
+ "p_settings": {
+  "message": "Setelan"
+ },
+ "p_helpTitle": {
+  "message": "Ada masalah di situs ini?"
+ },
+ "p_ads": {
+  "message": "Iklan masih muncul"
+ },
+ "p_broken": {
+  "message": "Halaman tampak rusak"
+ },
+ "p_reset": {
+  "message": "Kembali ke mode normal"
+ },
+ "p_report": {
+  "message": "Salin laporan"
+ },
+ "p_cookies": {
+  "message": "Sembunyikan banner cookie"
+ },
+ "p_cookiesSub": {
+  "message": "Gratis, di semua situs"
+ },
+ "p_channel": {
+  "message": "Izinkan iklan di channel ini"
+ },
+ "p_notice": {
+  "message": "Perubahan berlaku setelah dimuat ulang."
+ },
+ "p_reload": {
+  "message": "Muat ulang"
+ },
+ "p_foot": {
+  "message": "Tanpa pelacakan. Tanpa pengumpulan data."
+ },
+ "p_strong": {
+  "message": "Mode terkuat aktif untuk situs ini."
+ },
+ "p_gentle": {
+  "message": "Mode ringan aktif untuk situs ini."
+ },
+ "p_applying": {
+  "message": "Menerapkan dan memuat ulang…"
+ },
+ "p_failed": {
+  "message": "Tidak dapat mengubah situs ini. Muat ulang halaman."
+ },
+ "p_adsMax": {
+  "message": "Situs ini sudah memakai mode terkuat. Gunakan “$A1$” untuk sisanya.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "p_brokenMax": {
+  "message": "Sudah di mode ringan. Jika masih rusak, matikan SerenBlock untuk situs ini di atas."
+ },
+ "p_copied": {
+  "message": "Disalin. Tempelkan di pesan ke dukungan."
+ },
+ "p_copyFail": {
+  "message": "Laporan tidak dapat disalin."
+ },
+ "k_start": {
+  "message": "Klik apa pun di halaman untuk memblokirnya."
+ },
+ "k_chosen": {
+  "message": "Ini akan disembunyikan di situs ini:"
+ },
+ "k_wider": {
+  "message": "Lebih luas"
+ },
+ "k_block": {
+  "message": "Blokir"
+ },
+ "k_cancel": {
+  "message": "Batal (Esc)"
+ }
+}

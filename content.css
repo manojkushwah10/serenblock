@@ -1,0 +1,12 @@
+/* Aam websites par asli ad slots chhupana.
+   Note: ".adsbox", ".ad-banner" jaise aam naam jaan-boojhkar NAHI chhupaye jaate —
+   sites inhe "bait" ki tarah use karke adblock pakadti hain. */
+html:not(.myab-off) iframe[id^="google_ads_iframe"],
+html:not(.myab-off) div[id^="div-gpt-ad"],
+html:not(.myab-off) div[id^="google_ads_iframe"],
+html:not(.myab-off) [id^="taboola-"],
+html:not(.myab-off) .trc_related_container,
+html:not(.myab-off) .OUTBRAIN,
+html:not(.myab-off) ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}

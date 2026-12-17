@@ -1,0 +1,421 @@
+{
+ "1": {
+  "name": "AdGuard Russian filter",
+  "desc": "Filter that enables ad blocking on websites in the Russian language.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "ru"
+  ],
+  "rules": 6014,
+  "version": "2.1.10.24",
+  "regex": 50,
+  "generic": 586,
+  "specific": 12896,
+  "scriptlets": 646,
+  "css": 997,
+  "hasGeneric": true
+ },
+ "2": {
+  "name": "AdGuard Base filter",
+  "desc": "EasyList + AdGuard Base filter. This filter is necessary for quality ad blocking.",
+  "group": "ads",
+  "def": true,
+  "langs": [],
+  "rules": 78370,
+  "version": "2.5.11.81",
+  "regex": 150,
+  "generic": 14104,
+  "specific": 64542,
+  "scriptlets": 27644,
+  "css": 5110,
+  "hasGeneric": true
+ },
+ "3": {
+  "name": "AdGuard Tracking Protection filter",
+  "desc": "The most comprehensive list of various online counters and web analytics tools. Use this filter, if you do not want your actions on the Internet to be tracked.",
+  "group": "privacy",
+  "def": true,
+  "langs": [],
+  "rules": 140840,
+  "version": "2.1.18.0",
+  "regex": 15,
+  "generic": 18,
+  "specific": 433,
+  "scriptlets": 2173,
+  "css": 12,
+  "hasGeneric": true
+ },
+ "4": {
+  "name": "AdGuard Social Media filter",
+  "desc": "Filter for social media widgets (\"Like\" buttons and such).",
+  "group": "social",
+  "def": false,
+  "langs": [],
+  "rules": 629,
+  "version": "2.1.36.56",
+  "regex": 0,
+  "generic": 1216,
+  "specific": 23908,
+  "scriptlets": 107,
+  "css": 467,
+  "hasGeneric": true
+ },
+ "6": {
+  "name": "AdGuard German filter",
+  "desc": "EasyList Germany + AdGuard German filter. Filter list that specifically removes ads on websites in the German language.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "de"
+  ],
+  "rules": 2977,
+  "version": "2.0.55.31",
+  "regex": 9,
+  "generic": 398,
+  "specific": 10475,
+  "scriptlets": 1082,
+  "css": 200,
+  "hasGeneric": true
+ },
+ "7": {
+  "name": "AdGuard Japanese filter",
+  "desc": "Filter that enables ad blocking on websites in the Japanese language.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "ja"
+  ],
+  "rules": 2300,
+  "version": "2.0.79.29",
+  "regex": 21,
+  "generic": 142,
+  "specific": 12893,
+  "scriptlets": 482,
+  "css": 451,
+  "hasGeneric": true
+ },
+ "8": {
+  "name": "AdGuard Dutch filter",
+  "desc": "EasyList Dutch + AdGuard Dutch filter. Filter list that specifically removes ads on websites in the Dutch language.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "nl"
+  ],
+  "rules": 569,
+  "version": "2.0.9.54",
+  "regex": 0,
+  "generic": 52,
+  "specific": 1955,
+  "scriptlets": 56,
+  "css": 18,
+  "hasGeneric": true
+ },
+ "9": {
+  "name": "AdGuard Spanish/Portuguese filter",
+  "desc": "Filter list that specifically removes ads on websites in Spanish, Portuguese, and Brazilian Portuguese languages.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "es",
+   "pt"
+  ],
+  "rules": 1207,
+  "version": "2.0.36.74",
+  "regex": 7,
+  "generic": 93,
+  "specific": 4456,
+  "scriptlets": 1030,
+  "css": 316,
+  "hasGeneric": true
+ },
+ "13": {
+  "name": "AdGuard Turkish filter",
+  "desc": "Filter list that specifically removes ads on websites in the Turkish language.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "tr"
+  ],
+  "rules": 1634,
+  "version": "2.0.70.72",
+  "regex": 15,
+  "generic": 254,
+  "specific": 5685,
+  "scriptlets": 999,
+  "css": 666,
+  "hasGeneric": true
+ },
+ "16": {
+  "name": "AdGuard French filter",
+  "desc": "Liste FR + AdGuard French filter. Filter list that specifically removes ads on websites in the French language.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "fr"
+  ],
+  "rules": 10797,
+  "version": "2.0.58.57",
+  "regex": 2,
+  "generic": 1787,
+  "specific": 3346,
+  "scriptlets": 269,
+  "css": 97,
+  "hasGeneric": true
+ },
+ "17": {
+  "name": "AdGuard URL Tracking filter",
+  "desc": "Filter that enhances privacy by removing tracking parameters from URLs.",
+  "group": "privacy",
+  "def": true,
+  "langs": [],
+  "rules": 2706,
+  "version": "2.0.14.91",
+  "regex": 25,
+  "generic": 0,
+  "specific": 6,
+  "scriptlets": 0,
+  "css": 0,
+  "hasGeneric": false
+ },
+ "18": {
+  "name": "AdGuard Cookie Notices filter",
+  "desc": "Blocks cookie notices on web pages.",
+  "group": "annoyances",
+  "def": false,
+  "langs": [],
+  "rules": 2933,
+  "version": "2.1.2.11",
+  "regex": 1,
+  "generic": 1701,
+  "specific": 24135,
+  "scriptlets": 6897,
+  "css": 8561,
+  "hasGeneric": true
+ },
+ "19": {
+  "name": "AdGuard Popups filter",
+  "desc": "Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.",
+  "group": "annoyances",
+  "def": false,
+  "langs": [],
+  "rules": 2188,
+  "version": "2.0.89.89",
+  "regex": 5,
+  "generic": 93,
+  "specific": 25171,
+  "scriptlets": 2051,
+  "css": 4145,
+  "hasGeneric": true
+ },
+ "20": {
+  "name": "AdGuard Mobile App Banners filter",
+  "desc": "Blocks irritating banners that promote mobile apps of websites.",
+  "group": "annoyances",
+  "def": false,
+  "langs": [],
+  "rules": 160,
+  "version": "2.0.35.9",
+  "regex": 0,
+  "generic": 14,
+  "specific": 5405,
+  "scriptlets": 286,
+  "css": 506,
+  "hasGeneric": true
+ },
+ "21": {
+  "name": "AdGuard Other Annoyances filter",
+  "desc": "Blocks irritating elements that do not fall under popular categories of annoyances, such as website promotional offers and restrictions on copying and text selection.",
+  "group": "annoyances",
+  "def": false,
+  "langs": [],
+  "rules": 551,
+  "version": "2.0.51.31",
+  "regex": 1,
+  "generic": 11,
+  "specific": 12103,
+  "scriptlets": 2331,
+  "css": 2247,
+  "hasGeneric": true
+ },
+ "22": {
+  "name": "AdGuard Widgets filter",
+  "desc": "Blocks annoying third-party widgets: online assistants, live support chats, etc.",
+  "group": "annoyances",
+  "def": false,
+  "langs": [],
+  "rules": 863,
+  "version": "2.0.15.93",
+  "regex": 0,
+  "generic": 37,
+  "specific": 2251,
+  "scriptlets": 13,
+  "css": 42,
+  "hasGeneric": true
+ },
+ "23": {
+  "name": "AdGuard Ukrainian filter",
+  "desc": "Filter that enables ad blocking on websites in the Ukrainian language.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "uk"
+  ],
+  "rules": 3119,
+  "version": "2.0.9.72",
+  "regex": 16,
+  "generic": 586,
+  "specific": 2583,
+  "scriptlets": 262,
+  "css": 246,
+  "hasGeneric": true
+ },
+ "109": {
+  "name": "EasyList Italy",
+  "desc": "Additional filter list for websites in Italian.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "it"
+  ],
+  "rules": 1134,
+  "version": "2.2.2.97",
+  "regex": 2,
+  "generic": 439,
+  "specific": 4850,
+  "scriptlets": 0,
+  "css": 0,
+  "hasGeneric": true
+ },
+ "112": {
+  "name": "Liste AR",
+  "desc": "Additional filter list for websites in Arabic.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "ar"
+  ],
+  "rules": 945,
+  "version": "2.2.2.97",
+  "regex": 0,
+  "generic": 245,
+  "specific": 430,
+  "scriptlets": 0,
+  "css": 0,
+  "hasGeneric": true
+ },
+ "120": {
+  "name": "AdBlockID",
+  "desc": "Additional filter list for websites in Indonesian and Malay.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "id"
+  ],
+  "rules": 1494,
+  "version": "2.0.31.18",
+  "regex": 3,
+  "generic": 3260,
+  "specific": 7857,
+  "scriptlets": 278,
+  "css": 111,
+  "hasGeneric": true
+ },
+ "214": {
+  "name": "ABPVN List",
+  "desc": "Vietnamese adblock filter list.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "vi"
+  ],
+  "rules": 378,
+  "version": "2.0.47.42",
+  "regex": 2,
+  "generic": 23,
+  "specific": 823,
+  "scriptlets": 189,
+  "css": 10,
+  "hasGeneric": true
+ },
+ "224": {
+  "name": "AdGuard Chinese filter",
+  "desc": "EasyList China + AdGuard Chinese filter. Filter list that specifically removes ads on websites in Chinese language.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "zh"
+  ],
+  "rules": 12199,
+  "version": "2.1.71.40",
+  "regex": 22,
+  "generic": 817,
+  "specific": 8456,
+  "scriptlets": 472,
+  "css": 213,
+  "hasGeneric": true
+ },
+ "227": {
+  "name": "filterslist-KO Classic filter list",
+  "desc": "The filterslist-KO Classic filter list for AdGuard blocks ads and disables anti-adblock scripts on Korean-language websites and apps.",
+  "group": "regional",
+  "def": false,
+  "langs": [
+   "ko"
+  ],
+  "rules": 1585,
+  "version": "2.0.26.59",
+  "regex": 155,
+  "generic": 84,
+  "specific": 2356,
+  "scriptlets": 214,
+  "css": 265,
+  "hasGeneric": true
+ },
+ "253": {
+  "name": "IndianList",
+  "desc": "Additional filter list for websites in Hindi, Tamil and other Dravidian and Indic languages.",
+  "group": "ads",
+  "def": true,
+  "langs": [],
+  "rules": 5509,
+  "version": "2.0.96.28",
+  "regex": 0,
+  "generic": 0,
+  "specific": 11470,
+  "scriptlets": 0,
+  "css": 0,
+  "hasGeneric": false
+ },
+ "256": {
+  "name": "Scam Blocklist by DurableNapkin",
+  "desc": "List for blocking untrustworthy websites.",
+  "group": "security",
+  "def": false,
+  "langs": [],
+  "rules": 946,
+  "version": "2.0.9.77",
+  "regex": 0,
+  "generic": 0,
+  "specific": 0,
+  "scriptlets": 0,
+  "css": 0,
+  "hasGeneric": false
+ },
+ "257": {
+  "name": "uBlock Origin – Badware risks",
+  "desc": "Filter for risky sites, warning users of potential threats.",
+  "group": "security",
+  "def": true,
+  "langs": [],
+  "rules": 4527,
+  "version": "2.0.13.39",
+  "regex": 114,
+  "generic": 63,
+  "specific": 413,
+  "scriptlets": 0,
+  "css": 0,
+  "hasGeneric": true
+ }
+}

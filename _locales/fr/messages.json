@@ -1,0 +1,163 @@
+{
+ "appName": {
+  "message": "SerenBlock : bloqueur de pubs, pop-ups et bannières cookies"
+ },
+ "appDesc": {
+  "message": "Bloque publicités, traqueurs, pop-ups, bannières de cookies et pubs YouTube. Gratuit, sans pistage."
+ },
+ "cmdToggle": {
+  "message": "Suspendre ou reprendre SerenBlock sur ce site"
+ },
+ "cmdPick": {
+  "message": "Choisir un élément à bloquer"
+ },
+ "menuPick": {
+  "message": "Bloquer un élément de cette page…"
+ },
+ "menuPause": {
+  "message": "Suspendre / reprendre SerenBlock sur ce site"
+ },
+ "menuDash": {
+  "message": "Ouvrir les réglages de SerenBlock"
+ },
+ "titleOff": {
+  "message": "SerenBlock : désactivé"
+ },
+ "titleOn": {
+  "message": "SerenBlock : pubs bloquées"
+ },
+ "titlePaused": {
+  "message": "SerenBlock : suspendu sur ce site"
+ },
+ "twitchCover": {
+  "message": "Pub coupée par SerenBlock. Le direct revient bientôt."
+ },
+ "p_tag": {
+  "message": "Naviguez au calme, sans pub"
+ },
+ "p_masterTitle": {
+  "message": "Activer ou désactiver SerenBlock"
+ },
+ "p_onTitle": {
+  "message": "Protection activée"
+ },
+ "p_onSub": {
+  "message": "Les pubs et pop-ups sont bloqués"
+ },
+ "p_offTitle": {
+  "message": "Protection désactivée"
+ },
+ "p_offSub": {
+  "message": "Activez-la pour bloquer les pubs partout"
+ },
+ "p_pausedTitle": {
+  "message": "Suspendu sur ce site"
+ },
+ "p_pausedSub": {
+  "message": "Les pubs sont autorisées ici"
+ },
+ "p_stPage": {
+  "message": "Bloqués sur cette page"
+ },
+ "p_stYt": {
+  "message": "Pubs YouTube passées"
+ },
+ "p_stTotal": {
+  "message": "Bloqués au total"
+ },
+ "p_siteTitle": {
+  "message": "Bloquer les pubs sur ce site"
+ },
+ "p_siteOn": {
+  "message": "Pubs bloquées sur ce site"
+ },
+ "p_thisPage": {
+  "message": "Cette page"
+ },
+ "p_notHere": {
+  "message": "Indisponible sur les pages du navigateur"
+ },
+ "p_pick": {
+  "message": "Bloquer un élément"
+ },
+ "p_settings": {
+  "message": "Réglages"
+ },
+ "p_helpTitle": {
+  "message": "Un problème sur ce site ?"
+ },
+ "p_ads": {
+  "message": "Je vois encore des pubs"
+ },
+ "p_broken": {
+  "message": "La page s’affiche mal"
+ },
+ "p_reset": {
+  "message": "Revenir au mode normal"
+ },
+ "p_report": {
+  "message": "Copier le rapport"
+ },
+ "p_cookies": {
+  "message": "Masquer les bandeaux cookies"
+ },
+ "p_cookiesSub": {
+  "message": "Gratuit, sur tous les sites"
+ },
+ "p_channel": {
+  "message": "Autoriser les pubs sur cette chaîne"
+ },
+ "p_notice": {
+  "message": "Rechargez pour appliquer."
+ },
+ "p_reload": {
+  "message": "Recharger"
+ },
+ "p_foot": {
+  "message": "Aucun pistage. Aucune donnée collectée."
+ },
+ "p_strong": {
+  "message": "Le mode le plus fort est actif ici."
+ },
+ "p_gentle": {
+  "message": "Le mode doux est actif ici."
+ },
+ "p_applying": {
+  "message": "Application et rechargement…"
+ },
+ "p_failed": {
+  "message": "Modification impossible. Rechargez la page."
+ },
+ "p_adsMax": {
+  "message": "Ce site est déjà au mode le plus fort. Utilisez « $A1$ » pour le reste.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "p_brokenMax": {
+  "message": "Déjà en mode doux. Si le problème reste, désactivez SerenBlock pour ce site ci-dessus."
+ },
+ "p_copied": {
+  "message": "Copié. Collez-le dans votre message au support."
+ },
+ "p_copyFail": {
+  "message": "Impossible de copier le rapport."
+ },
+ "k_start": {
+  "message": "Cliquez sur ce que vous voulez bloquer."
+ },
+ "k_chosen": {
+  "message": "Ceci sera masqué sur ce site :"
+ },
+ "k_wider": {
+  "message": "Plus large"
+ },
+ "k_block": {
+  "message": "Bloquer"
+ },
+ "k_cancel": {
+  "message": "Annuler (Échap)"
+ }
+}

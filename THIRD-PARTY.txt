@@ -1,0 +1,51 @@
+SerenBlock — third-party components
+===============================
+
+SerenBlock itself is free software, distributed under the GNU General Public
+License v3 (see LICENSE.txt). It bundles the following community work.
+Thank you to everyone who maintains it.
+
+Source code: https://github.com/manojkushwah10/serenblock
+
+Blocking rules (folders: rulesets/, data/)
+------------------------------------------
+Converted to Chrome's declarative format by the @adguard/dnr-rulesets
+package (GPL-3.0).
+
+- AdGuard filters: Base, Tracking Protection, URL Tracking, Cookie Notices,
+  Popups, Mobile App Banners, Other Annoyances, Widgets, Social Media and the
+  language filters. (c) Adguard Software Ltd. GPL-3.0.
+  https://github.com/AdguardTeam/AdguardFilters
+- EasyList and the regional EasyList projects (the AdGuard Base filter
+  includes EasyList; EasyList Italy is bundled separately).
+  GPL-3.0 / CC BY-SA 3.0.  https://easylist.to
+- IndianList: GPL-3.0 / CC BY-SA 3.0 (EasyList licence).
+  https://easylist.to/pages/licence.html
+- ABPVN List: GPL-3.0.  https://github.com/abpvn/abpvn
+- AdBlockID: GPL-3.0.  https://github.com/realodix/AdBlockID
+- filterslist-KO: GPL-3.0.  https://github.com/FilteringDev/filterslists-KO
+- Liste AR: CC BY-SA 3.0.  https://creativecommons.org/licenses/by-sa/3.0/
+- uBlock Origin "Badware risks": GPL-3.0.
+  https://github.com/uBlockOrigin/uAssets
+- Scam Blocklist by DurableNapkin: MIT.  https://mit-license.org/
+
+Changes made by SerenBlock: the lists are converted to JSON/CSS, and rules that
+Chrome cannot use, or that would hide or block paywalls, are left out
+(tools/update-lists.mjs).
+
+The exact version of every list is shown on the "Filter lists" page of the
+SerenBlock settings.
+
+Scriptlets and redirect resources (folders: lib/, web-accessible-resources/)
+---------------------------------------------------------------------------
+- AdGuard Scriptlets (@adguard/scriptlets), GPL-3.0.
+  https://github.com/AdguardTeam/Scriptlets
+
+Fonts (folder: fonts/)
+----------------------
+- Plus Jakarta Sans, (c) The Plus Jakarta Sans Project Authors, and
+  IBM Plex Mono, (c) IBM Corp. SIL Open Font License 1.1, see fonts/OFL-*.txt.
+
+If you redistribute SerenBlock (for example on the Chrome Web Store or GitHub),
+keep LICENSE.txt and this file in the package and make the source available
+under the GPL v3.

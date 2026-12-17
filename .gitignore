@@ -1,0 +1,7 @@
+dist/
+_metadata/
+.claude/
+.DS_Store
+# apni research, public repo me nahi
+docs/COMPETITORS.md
+docs/KEYWORDS.md

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title data-i18n="d_title">SerenBlock — Settings</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <aside class="side">
+    <div class="brand">
+      <img src="icons/icon128.png" alt="">
+      <div><div class="name">SerenBlock</div><div class="tag" data-i18n="d_tag">Calm, ad-free browsing</div></div>
+    </div>
+    <nav id="nav">
+      <a href="#overview" data-s="overview" data-i18n="d_overview">Overview</a>
+      <a href="#protection" data-s="protection" data-i18n="d_protection">Protection</a>
+      <a href="#lists" data-s="lists" data-i18n="d_lists">Filter lists</a>
+      <a href="#rules" data-s="rules" data-i18n="d_rules">My rules</a>
+      <a href="#sites" data-s="sites" data-i18n="d_sites">Allowed sites</a>
+      <a href="#backup" data-s="backup" data-i18n="d_backup">Backup</a>
+      <a href="#about" data-s="about" data-i18n="d_about">About</a>
+    </nav>
+    <div class="side-foot">v<span id="ver"></span></div>
+  </aside>
+
+  <main>
+    <div class="welcome" id="welcome" hidden>
+      <h2 data-i18n="d_welcome">Welcome to SerenBlock 👋</h2>
+      <p data-i18n="d_welcomeP">You're protected. Ads, trackers and pop-ups are blocked from now on — nothing to set up.</p>
+      <ul>
+        <li><b data-i18n="d_w1b">Pin the icon:</b> <span data-i18n="d_w1">click the puzzle icon in the toolbar, then the pin next to SerenBlock.</span></li>
+        <li><b data-i18n="d_w2b">Something left on a page?</b> <span data-i18n="d_w2">Right-click → “Block an element on this page…”.</span></li>
+        <li><b data-i18n="d_w3b">A site looks broken?</b> <span data-i18n="d_w3">Open the popup and press “Page looks broken”.</span></li>
+        <li><b data-i18n="d_w4b">No premium, no trial, no rating pop-ups.</b> <span data-i18n="d_w4">Everything is free.</span></li>
+      </ul>
+      <div class="actions">
+        <button class="btn" id="welcomeClose" data-i18n="d_gotIt">Got it</button>
+        <button class="btn ghost" id="reloadTabs" data-i18n="d_reloadTabs">Reload my open tabs</button>
+        <button class="btn ghost" id="welcomeCookies" data-i18n="d_cookiesToo">Hide cookie banners too</button>
+      </div>
+      <p data-i18n="d_reloadNote">Tabs opened before the install are protected after a reload. Text you typed in them but did not save will be lost.</p>
+    </div>
+
+    <!-- OVERVIEW -->
+    <section id="s-overview">
+      <h1 data-i18n="d_overview">Overview</h1>
+      <div class="cards">
+        <div class="card stat"><div class="num" id="stTotal">0</div><div class="lbl label" data-i18n="d_sAds">Ads &amp; trackers blocked</div></div>
+        <div class="card stat"><div class="num" id="stYt">0</div><div class="lbl label" data-i18n="d_sYt">YouTube ads skipped</div></div>
+        <div class="card stat"><div class="num" id="stNag">0</div><div class="lbl label" data-i18n="d_sNag">Anti-adblock pop-ups removed</div></div>
+        <div class="card stat"><div class="num" id="stPop">0</div><div class="lbl label" data-i18n="d_sPop">Pop-up tabs closed</div></div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_last7">Last 7 days</h3>
+        <div class="chart" id="chart"></div>
+        <p class="muted" id="since"></p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_active">Active protection</h3>
+        <p class="muted" id="rulesLine"></p>
+        <div id="failBox" class="warn" hidden></div>
+      </div>
+    </section>
+
+    <!-- PROTECTION -->
+    <section id="s-protection" hidden>
+      <h1 data-i18n="d_protection">Protection</h1>
+      <div class="card">
+        <div class="row">
+          <div><h3 data-i18n="d_master">SerenBlock protection</h3><p class="muted" data-i18n="d_masterP">Master switch for everything.</p></div>
+          <label class="switch"><input type="checkbox" id="fEnabled"><span class="track"><span class="thumb"></span></span></label>
+        </div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_level">Filtering level</h3>
+        <p class="muted" data-i18n="d_levelP">Higher levels remove more, but have a slightly higher chance of breaking a page.</p>
+        <div class="levels" id="levels">
+          <label class="level"><input type="radio" name="level" value="basic"><div><b data-i18n="d_basic">Basic</b><span data-i18n="d_basicP">Blocks ad and tracker requests only. Fastest, safest.</span></div></label>
+          <label class="level"><input type="radio" name="level" value="optimal"><div><b><span data-i18n="d_optimal">Optimal</span> <em data-i18n="d_rec">recommended</em></b><span data-i18n="d_optimalP">Adds site-specific clean-up and anti-adblock fixes.</span></div></label>
+          <label class="level"><input type="radio" name="level" value="complete"><div><b data-i18n="d_complete">Complete</b><span data-i18n="d_completeP">Also hides leftover ad placeholders on every site.</span></div></label>
+        </div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_extras">Extras</h3>
+        <div class="row"><div><b data-i18n="d_x1">Skip YouTube video ads</b><p class="muted" data-i18n="d_x1p">Jumps to the end of video ads and presses Skip for you.</p></div>
+          <label class="switch"><input type="checkbox" data-f="ytSkip"><span class="track"><span class="thumb"></span></span></label></div>
+        <div class="row"><div><b data-i18n="d_x2">Remove “AdBlock detected” pop-ups</b><p class="muted" data-i18n="d_x2p">Removes anti-adblock walls and unlocks scrolling.</p></div>
+          <label class="switch"><input type="checkbox" data-f="nagRemover"><span class="track"><span class="thumb"></span></span></label></div>
+        <div class="row"><div><b data-i18n="d_x3">Close pop-up ad tabs</b><p class="muted" data-i18n="d_x3p">Closes new tabs opened by known pop-up ad networks.</p></div>
+          <label class="switch"><input type="checkbox" data-f="popupTabs"><span class="track"><span class="thumb"></span></span></label></div>
+        <div class="row"><div><b data-i18n="d_x4">Close empty ad spaces</b><p class="muted" data-i18n="d_x4p">Removes the blank boxes left behind by blocked ads.</p></div>
+          <label class="switch"><input type="checkbox" data-f="collapse"><span class="track"><span class="thumb"></span></span></label></div>
+        <div class="row"><div><b data-i18n="d_x5">Mute Twitch ads</b><p class="muted" data-i18n="d_x5p">Twitch ads are part of the stream and cannot be removed. SerenBlock mutes and covers them.</p></div>
+          <label class="switch"><input type="checkbox" data-f="twitchAds"><span class="track"><span class="thumb"></span></span></label></div>
+        <div class="row"><div><b data-i18n="d_x6">Hide cookie banners</b><p class="muted" data-i18n="d_x6p">Hides most “accept cookies” pop-ups. A few sites may need them to work.</p></div>
+          <label class="switch"><input type="checkbox" id="fCookies"><span class="track"><span class="thumb"></span></span></label></div>
+        <div class="row"><div><b data-i18n="d_x7">Show blocked count on the icon</b><p class="muted" data-i18n="d_x7p">The small number on the toolbar icon.</p></div>
+          <label class="switch"><input type="checkbox" data-f="badge"><span class="track"><span class="thumb"></span></span></label></div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_theme">Appearance</h3>
+        <p class="muted" data-i18n="d_themeP">Colours of the popup and this page.</p>
+        <div class="themes" id="themes" role="radiogroup">
+          <label><input type="radio" name="theme" value="dark"><span data-i18n="d_dark">Dark</span></label>
+          <label><input type="radio" name="theme" value="light"><span data-i18n="d_light">Light</span></label>
+          <label><input type="radio" name="theme" value="auto"><span data-i18n="d_auto">Match system</span></label>
+        </div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_keys">Keyboard shortcuts</h3>
+        <p class="muted"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> <span data-i18n="d_k1">pause or resume on the current site</span> &nbsp;·&nbsp; <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> <span data-i18n="d_k2">pick an element to block. Change them at</span> <code>chrome://extensions/shortcuts</code>.</p>
+      </div>
+    </section>
+
+    <!-- LISTS -->
+    <section id="s-lists" hidden>
+      <h1 data-i18n="d_lists">Filter lists</h1>
+      <p class="muted" id="budget"></p>
+      <div id="listGroups"></div>
+    </section>
+
+    <!-- RULES -->
+    <section id="s-rules" hidden>
+      <h1 data-i18n="d_rules">My rules</h1>
+      <div class="card">
+        <h3 data-i18n="d_dom">Blocked domains</h3>
+        <p class="muted" data-i18n="d_domP">One domain per line. Every request to these domains is blocked on all sites.</p>
+        <textarea id="domains" rows="6" placeholder="ads.example.com&#10;tracker.example.net" spellcheck="false"></textarea>
+        <div class="actions"><button class="btn" id="saveDomains" data-i18n="d_save">Save</button><span class="saved" id="domSaved" hidden data-i18n="d_saved">Saved ✓</span></div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_hid">Hidden elements</h3>
+        <p class="muted" data-i18n="d_hidP">Created with “Block an element”. Remove a rule to show the element again.</p>
+        <div id="cosmeticList"></div>
+      </div>
+    </section>
+
+    <!-- SITES -->
+    <section id="s-sites" hidden>
+      <h1 data-i18n="d_sites">Allowed sites</h1>
+      <div class="card">
+        <p class="muted" data-i18n="d_sitesP">SerenBlock is paused on these sites. Ads are shown there.</p>
+        <div class="add"><input id="siteInput" placeholder="example.com" spellcheck="false"><button class="btn" id="siteAdd" data-i18n="d_addSite">Add site</button></div>
+        <div id="siteList"></div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_yt">Allowed YouTube channels</h3>
+        <p class="muted" data-i18n="d_ytP">Ads play on these channels, so their creators get paid. Add one from the popup while watching its video.</p>
+        <div id="channelList"></div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_modes">Sites with their own mode</h3>
+        <p class="muted" data-i18n="d_modesP">Set from the popup with “Still seeing ads” or “Page looks broken”.</p>
+        <div id="modeList"></div>
+      </div>
+    </section>
+
+    <!-- BACKUP -->
+    <section id="s-backup" hidden>
+      <h1 data-i18n="d_backup">Backup</h1>
+      <div class="card">
+        <h3 data-i18n="d_exp">Export / import settings</h3>
+        <p class="muted" data-i18n="d_expP">Move your lists, rules and allowed sites to another computer.</p>
+        <div class="actions">
+          <button class="btn" id="exportBtn" data-i18n="d_expB">Export to file</button>
+          <button class="btn ghost" id="importBtn" data-i18n="d_impB">Import from file</button>
+          <input type="file" id="importFile" accept="application/json" hidden>
+          <span class="saved" id="bkMsg" hidden></span>
+        </div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_reset">Reset</h3>
+        <div class="actions">
+          <button class="btn ghost" id="resetStats" data-i18n="d_resetStats">Reset statistics</button>
+          <button class="btn danger" id="resetAll" data-i18n="d_resetAll">Reset all settings</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="s-about" hidden>
+      <h1 data-i18n="d_about">About</h1>
+      <div class="card">
+        <h3>SerenBlock</h3>
+        <p data-i18n="d_ab1">No tracking. No data collection. No “acceptable ads”. Nothing leaves your browser.</p>
+        <p class="muted" data-i18n="d_ab2">SerenBlock never switches itself off and never whitelists advertisers. You are always in control.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="d_cred">Credits &amp; licences</h3>
+        <p class="muted" data-i18n="d_credP">SerenBlock is free software under the GNU GPL v3. Blocking rules come from community filter lists, used under their own licences:</p>
+        <ul class="credits">
+          <li>AdGuard filters (Base, Tracking Protection, URL Tracking, Annoyances, Social, language filters) — GPL-3.0</li>
+          <li>EasyList and regional EasyList projects — GPL-3.0 / CC BY-SA 3.0</li>
+          <li>IndianList, ABPVN, AdBlockID, Liste AR, Polish filters, filterslist-KO — their respective licences</li>
+          <li>uBlock Origin “Badware risks” — GPL-3.0; Scam Blocklist by DurableNapkin — MIT</li>
+          <li>Scriptlets and redirect resources — AdGuard Scriptlets (GPL-3.0)</li>
+        </ul>
+        <p class="muted"><a href="https://github.com/manojkushwah10/serenblock" target="_blank" rel="noreferrer">github.com/manojkushwah10/serenblock</a></p>
+        <p class="muted" data-i18n="d_credF">See LICENSE.txt and THIRD-PARTY.txt inside the extension folder.</p>
+      </div>
+    </section>
+  </main>
+  <script src="i18n.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

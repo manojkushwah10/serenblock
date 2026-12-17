@@ -1,0 +1,11 @@
+aside[data-mrf-recirculation="Trending Bar"],
+.arcontactus-message-button,
+.arcontactus-prompt,
+.hs-sosyal,
+.sosyal:not(body):not(html),
+.td_block_social_counter,
+.cta-welcome-bundle,
+.cta-vip-promo,
+.canvas__header > .banner[data-google-analytics-payload],
+html[data-lt-installed="true"] > body[style=""] a[href="/user/profile/premium-membership"] > img,
+html[data-lt-installed="true"] > body[style=""] > main + script ~ div[class^="_"]{display:none!important}

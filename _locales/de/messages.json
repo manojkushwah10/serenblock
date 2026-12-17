@@ -1,0 +1,163 @@
+{
+ "appName": {
+  "message": "SerenBlock: Werbung, Pop-ups & Cookie-Banner blockieren"
+ },
+ "appDesc": {
+  "message": "Blockiert Werbung, Tracker, Pop-ups, Cookie-Banner und YouTube-Werbung. Kostenlos, ohne Tracking."
+ },
+ "cmdToggle": {
+  "message": "SerenBlock auf dieser Website pausieren oder fortsetzen"
+ },
+ "cmdPick": {
+  "message": "Element zum Blockieren auswählen"
+ },
+ "menuPick": {
+  "message": "Element auf dieser Seite blockieren…"
+ },
+ "menuPause": {
+  "message": "SerenBlock hier pausieren / fortsetzen"
+ },
+ "menuDash": {
+  "message": "SerenBlock-Einstellungen öffnen"
+ },
+ "titleOff": {
+  "message": "SerenBlock – aus"
+ },
+ "titleOn": {
+  "message": "SerenBlock – blockiert Werbung"
+ },
+ "titlePaused": {
+  "message": "SerenBlock – hier pausiert"
+ },
+ "twitchCover": {
+  "message": "Werbung von SerenBlock stummgeschaltet. Der Stream geht gleich weiter."
+ },
+ "p_tag": {
+  "message": "Ruhig und werbefrei surfen"
+ },
+ "p_masterTitle": {
+  "message": "SerenBlock ein- oder ausschalten"
+ },
+ "p_onTitle": {
+  "message": "Schutz ist an"
+ },
+ "p_onSub": {
+  "message": "Werbung und Pop-ups werden blockiert"
+ },
+ "p_offTitle": {
+  "message": "Schutz ist aus"
+ },
+ "p_offSub": {
+  "message": "Einschalten, um Werbung überall zu blockieren"
+ },
+ "p_pausedTitle": {
+  "message": "Auf dieser Website pausiert"
+ },
+ "p_pausedSub": {
+  "message": "Werbung ist hier erlaubt"
+ },
+ "p_stPage": {
+  "message": "Auf dieser Seite blockiert"
+ },
+ "p_stYt": {
+  "message": "YouTube-Werbung übersprungen"
+ },
+ "p_stTotal": {
+  "message": "Insgesamt blockiert"
+ },
+ "p_siteTitle": {
+  "message": "Werbung auf dieser Website blockieren"
+ },
+ "p_siteOn": {
+  "message": "Werbung wird hier blockiert"
+ },
+ "p_thisPage": {
+  "message": "Diese Seite"
+ },
+ "p_notHere": {
+  "message": "Auf Browserseiten nicht verfügbar"
+ },
+ "p_pick": {
+  "message": "Element blockieren"
+ },
+ "p_settings": {
+  "message": "Einstellungen"
+ },
+ "p_helpTitle": {
+  "message": "Stimmt hier etwas nicht?"
+ },
+ "p_ads": {
+  "message": "Ich sehe noch Werbung"
+ },
+ "p_broken": {
+  "message": "Seite sieht kaputt aus"
+ },
+ "p_reset": {
+  "message": "Zurück zum Normalmodus"
+ },
+ "p_report": {
+  "message": "Bericht kopieren"
+ },
+ "p_cookies": {
+  "message": "Cookie-Banner ausblenden"
+ },
+ "p_cookiesSub": {
+  "message": "Kostenlos, auf jeder Website"
+ },
+ "p_channel": {
+  "message": "Werbung auf diesem Kanal erlauben"
+ },
+ "p_notice": {
+  "message": "Änderungen gelten nach dem Neuladen."
+ },
+ "p_reload": {
+  "message": "Neu laden"
+ },
+ "p_foot": {
+  "message": "Kein Tracking. Keine Datensammlung."
+ },
+ "p_strong": {
+  "message": "Stärkster Modus ist hier aktiv."
+ },
+ "p_gentle": {
+  "message": "Sanfter Modus ist hier aktiv."
+ },
+ "p_applying": {
+  "message": "Wird angewendet und neu geladen…"
+ },
+ "p_failed": {
+  "message": "Änderung nicht möglich. Lade die Seite neu."
+ },
+ "p_adsMax": {
+  "message": "Hier läuft schon der stärkste Modus. Entferne den Rest mit „$A1$“.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "p_brokenMax": {
+  "message": "Sanfter Modus ist schon an. Hilft das nicht, schalte SerenBlock oben für diese Website aus."
+ },
+ "p_copied": {
+  "message": "Kopiert. Füge es in deine Nachricht an den Support ein."
+ },
+ "p_copyFail": {
+  "message": "Bericht konnte nicht kopiert werden."
+ },
+ "k_start": {
+  "message": "Klicke auf das, was du blockieren möchtest."
+ },
+ "k_chosen": {
+  "message": "Das wird hier ausgeblendet:"
+ },
+ "k_wider": {
+  "message": "Größer"
+ },
+ "k_block": {
+  "message": "Blockieren"
+ },
+ "k_cancel": {
+  "message": "Abbrechen (Esc)"
+ }
+}

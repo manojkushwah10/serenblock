@@ -1,0 +1,5262 @@
+[
+ {
+  "id": 1,
+  "priority": 2500,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/adsbygoogle.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "priority": 2500,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/gpt.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||securepubads.g.doubleclick.net/tag/js/gpt.js",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "priority": 2500,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/gpt.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||www.googletagservices.com/tag/js/gpt.js",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "priority": 2500,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/gpt.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googletagservices.com/tag/js/gpt.js",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||doubleclick.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||doubleclick.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||doubleclick.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||doubleclick.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||doubleclick.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 10,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googlesyndication.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googlesyndication.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googlesyndication.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googlesyndication.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||googlesyndication.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googleadservices.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googleadservices.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 17,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googleadservices.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 18,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googleadservices.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||googleadservices.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 20,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adservice.google.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adservice.google.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adservice.google.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 23,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adservice.google.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adservice.google.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 25,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||pagead2.googlesyndication.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||pagead2.googlesyndication.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||pagead2.googlesyndication.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||pagead2.googlesyndication.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||pagead2.googlesyndication.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googletagservices.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 31,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googletagservices.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 32,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googletagservices.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 33,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||googletagservices.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 34,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||googletagservices.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 35,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||amazon-adsystem.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 36,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||amazon-adsystem.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 37,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||amazon-adsystem.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 38,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||amazon-adsystem.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 39,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||amazon-adsystem.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 40,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adnxs.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 41,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adnxs.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 42,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adnxs.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 43,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adnxs.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 44,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adnxs.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 45,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||criteo.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 46,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||criteo.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 47,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||criteo.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 48,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||criteo.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 49,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||criteo.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 50,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||criteo.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 51,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||criteo.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 52,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||criteo.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 53,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||criteo.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 54,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||criteo.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 55,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||taboola.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 56,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||taboola.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 57,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||taboola.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 58,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||taboola.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 59,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||taboola.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 60,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||outbrain.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 61,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||outbrain.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 62,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||outbrain.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 63,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||outbrain.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 64,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||outbrain.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 65,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||pubmatic.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 66,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||pubmatic.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 67,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||pubmatic.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 68,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||pubmatic.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 69,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||pubmatic.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 70,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||rubiconproject.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 71,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||rubiconproject.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 72,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||rubiconproject.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 73,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||rubiconproject.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 74,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||rubiconproject.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 75,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||openx.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 76,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||openx.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 77,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||openx.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 78,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||openx.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 79,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||openx.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 80,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||casalemedia.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 81,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||casalemedia.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 82,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||casalemedia.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 83,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||casalemedia.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 84,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||casalemedia.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 85,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adsrvr.org^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 86,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adsrvr.org^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 87,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adsrvr.org^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 88,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adsrvr.org^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 89,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adsrvr.org^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 90,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||advertising.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 91,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||advertising.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 92,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||advertising.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 93,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||advertising.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 94,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||advertising.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 95,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||media.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 96,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||media.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 97,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||media.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 98,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||media.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 99,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||media.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 100,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||moatads.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 101,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||moatads.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 102,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||moatads.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 103,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||moatads.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 104,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||moatads.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 105,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||scorecardresearch.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 106,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||scorecardresearch.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 107,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||scorecardresearch.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 108,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||scorecardresearch.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 109,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||scorecardresearch.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 110,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||quantserve.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 111,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||quantserve.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 112,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||quantserve.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 113,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||quantserve.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 114,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||quantserve.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 115,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||zedo.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 116,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||zedo.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 117,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||zedo.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 118,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||zedo.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 119,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||zedo.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 120,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||propellerads.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 121,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||propellerads.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 122,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||propellerads.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 123,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||propellerads.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 124,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||propellerads.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 125,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||popads.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 126,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||popads.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 127,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||popads.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 128,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||popads.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 129,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||popads.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 130,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||popcash.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 131,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||popcash.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 132,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||popcash.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 133,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||popcash.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 134,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||popcash.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 135,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adcash.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 136,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adcash.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 137,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adcash.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 138,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adcash.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 139,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adcash.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 140,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||exoclick.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 141,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||exoclick.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 142,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||exoclick.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 143,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||exoclick.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 144,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||exoclick.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 145,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||juicyads.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 146,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||juicyads.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 147,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||juicyads.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 148,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||juicyads.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 149,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||juicyads.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 150,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||mgid.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 151,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||mgid.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 152,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||mgid.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 153,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||mgid.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 154,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||mgid.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 155,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||revcontent.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 156,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||revcontent.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 157,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||revcontent.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 158,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||revcontent.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 159,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||revcontent.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 160,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||smartadserver.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 161,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||smartadserver.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 162,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||smartadserver.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 163,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||smartadserver.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 164,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||smartadserver.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 165,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||yieldmo.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 166,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||yieldmo.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 167,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||yieldmo.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 168,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||yieldmo.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 169,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||yieldmo.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 170,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||sharethrough.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 171,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||sharethrough.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 172,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||sharethrough.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 173,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||sharethrough.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 174,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||sharethrough.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 175,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||teads.tv^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 176,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||teads.tv^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 177,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||teads.tv^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 178,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||teads.tv^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 179,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||teads.tv^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 180,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adform.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 181,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adform.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 182,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adform.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 183,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adform.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 184,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adform.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 185,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||bidswitch.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 186,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||bidswitch.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 187,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||bidswitch.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 188,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||bidswitch.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 189,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||bidswitch.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 190,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||33across.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 191,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||33across.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 192,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||33across.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 193,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||33across.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 194,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||33across.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 195,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||indexww.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 196,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||indexww.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 197,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||indexww.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 198,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||indexww.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 199,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||indexww.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 200,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||spotxchange.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 201,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||spotxchange.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 202,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||spotxchange.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 203,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||spotxchange.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 204,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||spotxchange.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 205,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||springserve.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 206,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||springserve.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 207,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||springserve.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 208,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||springserve.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 209,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||springserve.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 210,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||lijit.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 211,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||lijit.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 212,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||lijit.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 213,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||lijit.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 214,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||lijit.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 215,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||sovrn.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 216,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||sovrn.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 217,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||sovrn.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 218,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||sovrn.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 219,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||sovrn.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 220,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||contextweb.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 221,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||contextweb.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 222,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||contextweb.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 223,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||contextweb.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 224,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||contextweb.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 225,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||3lift.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 226,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||3lift.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 227,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||3lift.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 228,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||3lift.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 229,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||3lift.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 230,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||gumgum.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 231,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||gumgum.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 232,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||gumgum.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 233,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||gumgum.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 234,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||gumgum.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 235,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adroll.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 236,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adroll.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 237,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adroll.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 238,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adroll.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 239,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adroll.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 240,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||infolinks.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 241,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||infolinks.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 242,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||infolinks.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 243,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||infolinks.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 244,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||infolinks.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 245,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||bidvertiser.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 246,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||bidvertiser.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 247,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||bidvertiser.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 248,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||bidvertiser.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 249,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||bidvertiser.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 250,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||hilltopads.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 251,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||hilltopads.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 252,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||hilltopads.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 253,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||hilltopads.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 254,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||hilltopads.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 255,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adsterra.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 256,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adsterra.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 257,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adsterra.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 258,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adsterra.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 259,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adsterra.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 260,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||a-ads.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 261,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||a-ads.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 262,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||a-ads.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 263,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||a-ads.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 264,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||a-ads.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 265,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adskeeper.com^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 266,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adskeeper.com^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 267,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adskeeper.com^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 268,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||adskeeper.com^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 269,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adskeeper.com^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 270,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.js"
+   }
+  },
+  "condition": {
+   "urlFilter": "||onclickads.net^",
+   "resourceTypes": [
+    "script"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 271,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.gif"
+   }
+  },
+  "condition": {
+   "urlFilter": "||onclickads.net^",
+   "resourceTypes": [
+    "image"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 272,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.html"
+   }
+  },
+  "condition": {
+   "urlFilter": "||onclickads.net^",
+   "resourceTypes": [
+    "sub_frame"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 273,
+  "priority": 2000,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "extensionPath": "/stubs/noop.txt"
+   }
+  },
+  "condition": {
+   "urlFilter": "||onclickads.net^",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "other"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ },
+ {
+  "id": 274,
+  "priority": 2000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||onclickads.net^",
+   "resourceTypes": [
+    "ping",
+    "media",
+    "stylesheet",
+    "object"
+   ],
+   "excludedInitiatorDomains": [
+    "youtube.com"
+   ]
+  }
+ }
+]

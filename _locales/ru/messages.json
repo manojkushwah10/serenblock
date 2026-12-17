@@ -1,0 +1,163 @@
+{
+ "appName": {
+  "message": "SerenBlock: блокировщик рекламы, окон и cookie-баннеров"
+ },
+ "appDesc": {
+  "message": "Блокирует рекламу, трекеры, всплывающие окна, баннеры cookie и рекламу на YouTube. Бесплатно, без слежки."
+ },
+ "cmdToggle": {
+  "message": "Приостановить или включить SerenBlock на этом сайте"
+ },
+ "cmdPick": {
+  "message": "Выбрать элемент для блокировки"
+ },
+ "menuPick": {
+  "message": "Заблокировать элемент на странице…"
+ },
+ "menuPause": {
+  "message": "Приостановить / включить SerenBlock на сайте"
+ },
+ "menuDash": {
+  "message": "Открыть настройки SerenBlock"
+ },
+ "titleOff": {
+  "message": "SerenBlock — выключен"
+ },
+ "titleOn": {
+  "message": "SerenBlock — блокирует рекламу"
+ },
+ "titlePaused": {
+  "message": "SerenBlock — приостановлен на этом сайте"
+ },
+ "twitchCover": {
+  "message": "SerenBlock отключил звук рекламы. Трансляция скоро вернётся."
+ },
+ "p_tag": {
+  "message": "Спокойно и без рекламы"
+ },
+ "p_masterTitle": {
+  "message": "Включить или выключить SerenBlock"
+ },
+ "p_onTitle": {
+  "message": "Защита включена"
+ },
+ "p_onSub": {
+  "message": "Реклама и всплывающие окна блокируются"
+ },
+ "p_offTitle": {
+  "message": "Защита выключена"
+ },
+ "p_offSub": {
+  "message": "Включите, чтобы блокировать рекламу везде"
+ },
+ "p_pausedTitle": {
+  "message": "Приостановлено на этом сайте"
+ },
+ "p_pausedSub": {
+  "message": "Реклама на этом сайте разрешена"
+ },
+ "p_stPage": {
+  "message": "Заблокировано на странице"
+ },
+ "p_stYt": {
+  "message": "Реклама YouTube пропущена"
+ },
+ "p_stTotal": {
+  "message": "Всего заблокировано"
+ },
+ "p_siteTitle": {
+  "message": "Блокировать рекламу на этом сайте"
+ },
+ "p_siteOn": {
+  "message": "Реклама здесь блокируется"
+ },
+ "p_thisPage": {
+  "message": "Эта страница"
+ },
+ "p_notHere": {
+  "message": "Недоступно на страницах браузера"
+ },
+ "p_pick": {
+  "message": "Скрыть элемент"
+ },
+ "p_settings": {
+  "message": "Настройки"
+ },
+ "p_helpTitle": {
+  "message": "Что-то не так на этом сайте?"
+ },
+ "p_ads": {
+  "message": "Реклама осталась"
+ },
+ "p_broken": {
+  "message": "Страница сломалась"
+ },
+ "p_reset": {
+  "message": "Вернуть обычный режим"
+ },
+ "p_report": {
+  "message": "Скопировать отчёт"
+ },
+ "p_cookies": {
+  "message": "Скрывать баннеры о cookie"
+ },
+ "p_cookiesSub": {
+  "message": "Бесплатно, на всех сайтах"
+ },
+ "p_channel": {
+  "message": "Разрешить рекламу на этом канале"
+ },
+ "p_notice": {
+  "message": "Изменения вступят в силу после перезагрузки."
+ },
+ "p_reload": {
+  "message": "Обновить"
+ },
+ "p_foot": {
+  "message": "Без слежки и сбора данных."
+ },
+ "p_strong": {
+  "message": "Для этого сайта включён самый сильный режим."
+ },
+ "p_gentle": {
+  "message": "Для этого сайта включён мягкий режим."
+ },
+ "p_applying": {
+  "message": "Применяем и перезагружаем…"
+ },
+ "p_failed": {
+  "message": "Не удалось изменить режим. Обновите страницу."
+ },
+ "p_adsMax": {
+  "message": "Самый сильный режим уже включён. Уберите остальное кнопкой «$A1$».",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "p_brokenMax": {
+  "message": "Мягкий режим уже включён. Если не помогло, отключите SerenBlock для этого сайта выше."
+ },
+ "p_copied": {
+  "message": "Скопировано. Вставьте в сообщение поддержке."
+ },
+ "p_copyFail": {
+  "message": "Не удалось скопировать отчёт."
+ },
+ "k_start": {
+  "message": "Нажмите на то, что хотите скрыть."
+ },
+ "k_chosen": {
+  "message": "На этом сайте будет скрыто:"
+ },
+ "k_wider": {
+  "message": "Шире"
+ },
+ "k_block": {
+  "message": "Скрыть"
+ },
+ "k_cancel": {
+  "message": "Отмена (Esc)"
+ }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SerenBlock</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icons/icon128.png" alt="" class="logo" id="logo">
+      <div>
+        <div class="name">SerenBlock</div>
+        <div class="tag" data-i18n="p_tag">Calm, ad-free browsing</div>
+      </div>
+    </div>
+    <label class="switch" title="Turn SerenBlock on or off" data-i18n-title="p_masterTitle">
+      <input type="checkbox" id="master">
+      <span class="track"><span class="thumb"></span></span>
+    </label>
+  </header>
+
+  <section class="status" id="status">
+    <div class="pill"><span class="dot"></span><span id="statusSub" data-i18n="p_onSub">Ads and pop-ups are being blocked</span></div>
+    <div class="status-title" id="statusTitle" data-i18n="p_onTitle">Protection is on</div>
+  </section>
+
+  <section class="stats">
+    <div class="stat">
+      <div class="num" id="pageCount">0</div>
+      <div class="label" data-i18n="p_stPage">Blocked on this page</div>
+    </div>
+    <div class="stat">
+      <div class="num" id="ytCount">0</div>
+      <div class="label" data-i18n="p_stYt">YouTube ads skipped</div>
+    </div>
+    <div class="stat">
+      <div class="num" id="totalCount">0</div>
+      <div class="label" data-i18n="p_stTotal">Blocked in total</div>
+    </div>
+  </section>
+
+  <section class="site">
+    <div class="site-info">
+      <div class="favicon" id="favicon">?</div>
+      <div class="site-text">
+        <div class="host" id="host">—</div>
+        <div class="site-sub" id="siteSub" data-i18n="p_siteOn">Blocking ads on this site</div>
+      </div>
+    </div>
+    <label class="switch" title="Block ads on this site" data-i18n-title="p_siteTitle">
+      <input type="checkbox" id="siteToggle">
+      <span class="track"><span class="thumb"></span></span>
+    </label>
+  </section>
+
+  <section class="quick">
+    <button id="pickBtn" title="Alt+Shift+E">
+      <svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 4l7 16 2.5-6.5L20 11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span data-i18n="p_pick">Block element</span>
+    </button>
+    <button id="dashBtn">
+      <svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="6" r="2.2" fill="currentColor"/><circle cx="15" cy="12" r="2.2" fill="currentColor"/><circle cx="8" cy="18" r="2.2" fill="currentColor"/></svg>
+      <span data-i18n="p_settings">Settings</span>
+    </button>
+  </section>
+
+  <section class="help" id="help" hidden>
+    <div class="help-head">
+      <div class="help-title" data-i18n="p_helpTitle">Something wrong on this site?</div>
+      <div class="help-links">
+        <button id="resetMode" hidden data-i18n="p_reset">Back to normal mode</button>
+        <button id="reportBtn" data-i18n="p_report">Copy report</button>
+      </div>
+    </div>
+    <div class="help-btns">
+      <button id="adsBtn" data-i18n="p_ads">Still seeing ads</button>
+      <button id="brokenBtn" data-i18n="p_broken">Page looks broken</button>
+    </div>
+    <div class="help-msg" id="helpMsg" role="status" hidden></div>
+  </section>
+
+  <label class="cookie" id="channelRow" hidden>
+    <span><span data-i18n="p_channel">Allow ads on this channel</span><small id="channelName"></small></span>
+    <span class="switch"><input type="checkbox" id="channelToggle"><span class="track"><span class="thumb"></span></span></span>
+  </label>
+
+  <label class="cookie">
+    <span><span data-i18n="p_cookies">Hide cookie banners</span><small data-i18n="p_cookiesSub">Free, on every site</small></span>
+    <span class="switch"><input type="checkbox" id="cookieToggle"><span class="track"><span class="thumb"></span></span></span>
+  </label>
+
+  <div class="notice" id="notice" hidden>
+    <span data-i18n="p_notice">Changes apply after reload.</span>
+    <button class="btn" id="reloadBtn" data-i18n="p_reload">Reload page</button>
+  </div>
+
+  <footer>
+    <span>v<span id="ver"></span></span>
+    <span>•</span>
+    <span data-i18n="p_foot">No tracking. No data collected.</span>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

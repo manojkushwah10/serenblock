@@ -1,0 +1,551 @@
+{
+ "appName": {
+  "message": "SerenBlock: Ad, Popup & Cookie Banner Blocker"
+ },
+ "appDesc": {
+  "message": "Blocks ads, trackers, pop-up tabs and cookie banners. Mutes Twitch ads, skips YouTube ads. Free, calm and no tracking."
+ },
+ "cmdToggle": {
+  "message": "Pause or resume SerenBlock on the current site"
+ },
+ "cmdPick": {
+  "message": "Pick an element to block"
+ },
+ "menuPick": {
+  "message": "Block an element on this page…"
+ },
+ "menuPause": {
+  "message": "Pause / resume SerenBlock on this site"
+ },
+ "menuDash": {
+  "message": "Open SerenBlock settings"
+ },
+ "titleOff": {
+  "message": "SerenBlock — off"
+ },
+ "titleOn": {
+  "message": "SerenBlock — blocking ads"
+ },
+ "titlePaused": {
+  "message": "SerenBlock — paused on this site"
+ },
+ "twitchCover": {
+  "message": "Ad muted by SerenBlock. The stream will be back soon."
+ },
+ "p_tag": {
+  "message": "Calm, ad-free browsing"
+ },
+ "p_masterTitle": {
+  "message": "Turn SerenBlock on or off"
+ },
+ "p_onTitle": {
+  "message": "Protection is on"
+ },
+ "p_onSub": {
+  "message": "Ads and pop-ups are being blocked"
+ },
+ "p_offTitle": {
+  "message": "Protection is off"
+ },
+ "p_offSub": {
+  "message": "Turn on to block ads everywhere"
+ },
+ "p_pausedTitle": {
+  "message": "Paused on this site"
+ },
+ "p_pausedSub": {
+  "message": "Ads are allowed on this site"
+ },
+ "p_stPage": {
+  "message": "Blocked on this page"
+ },
+ "p_stYt": {
+  "message": "YouTube ads skipped"
+ },
+ "p_stTotal": {
+  "message": "Blocked in total"
+ },
+ "p_siteTitle": {
+  "message": "Block ads on this site"
+ },
+ "p_siteOn": {
+  "message": "Blocking ads on this site"
+ },
+ "p_thisPage": {
+  "message": "This page"
+ },
+ "p_notHere": {
+  "message": "Not available on browser pages"
+ },
+ "p_pick": {
+  "message": "Block element"
+ },
+ "p_settings": {
+  "message": "Settings"
+ },
+ "p_helpTitle": {
+  "message": "Something wrong on this site?"
+ },
+ "p_ads": {
+  "message": "Still seeing ads"
+ },
+ "p_broken": {
+  "message": "Page looks broken"
+ },
+ "p_reset": {
+  "message": "Back to normal mode"
+ },
+ "p_report": {
+  "message": "Copy report"
+ },
+ "p_cookies": {
+  "message": "Hide cookie banners"
+ },
+ "p_cookiesSub": {
+  "message": "Free, on every site"
+ },
+ "p_channel": {
+  "message": "Allow ads on this channel"
+ },
+ "p_notice": {
+  "message": "Changes apply after reload."
+ },
+ "p_reload": {
+  "message": "Reload page"
+ },
+ "p_foot": {
+  "message": "No tracking. No data collected."
+ },
+ "p_strong": {
+  "message": "Strongest mode is on for this site."
+ },
+ "p_gentle": {
+  "message": "Gentle mode is on for this site."
+ },
+ "p_applying": {
+  "message": "Applying and reloading…"
+ },
+ "p_failed": {
+  "message": "Could not change this site. Try reloading the page."
+ },
+ "p_adsMax": {
+  "message": "This site is already on the strongest mode. Use “$A1$” to remove what is left.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "p_brokenMax": {
+  "message": "Already on gentle mode. If it is still broken, switch SerenBlock off for this site above."
+ },
+ "p_copied": {
+  "message": "Copied. Paste it into your message to support."
+ },
+ "p_copyFail": {
+  "message": "Could not copy the report."
+ },
+ "d_title": {
+  "message": "SerenBlock — Settings"
+ },
+ "d_tag": {
+  "message": "Calm, ad-free browsing"
+ },
+ "d_overview": {
+  "message": "Overview"
+ },
+ "d_protection": {
+  "message": "Protection"
+ },
+ "d_lists": {
+  "message": "Filter lists"
+ },
+ "d_rules": {
+  "message": "My rules"
+ },
+ "d_sites": {
+  "message": "Allowed sites"
+ },
+ "d_backup": {
+  "message": "Backup"
+ },
+ "d_about": {
+  "message": "About"
+ },
+ "d_welcome": {
+  "message": "Welcome to SerenBlock 👋"
+ },
+ "d_welcomeP": {
+  "message": "You're protected. Ads, trackers and pop-ups are blocked from now on — nothing to set up."
+ },
+ "d_w1b": {
+  "message": "Pin the icon:"
+ },
+ "d_w1": {
+  "message": "click the puzzle icon in the toolbar, then the pin next to SerenBlock."
+ },
+ "d_w2b": {
+  "message": "Something left on a page?"
+ },
+ "d_w2": {
+  "message": "Right-click → “Block an element on this page…”."
+ },
+ "d_w3b": {
+  "message": "A site looks broken?"
+ },
+ "d_w3": {
+  "message": "Open the popup and press “Page looks broken”."
+ },
+ "d_w4b": {
+  "message": "No premium, no trial, no rating pop-ups."
+ },
+ "d_w4": {
+  "message": "Everything is free."
+ },
+ "d_gotIt": {
+  "message": "Got it"
+ },
+ "d_reloadTabs": {
+  "message": "Reload my open tabs"
+ },
+ "d_cookiesToo": {
+  "message": "Hide cookie banners too"
+ },
+ "d_reloadNote": {
+  "message": "Tabs opened before the install are protected after a reload. Text you typed in them but did not save will be lost."
+ },
+ "d_cookiesDone": {
+  "message": "Cookie banners hidden ✓"
+ },
+ "d_tabsDone": {
+  "message": "Reloaded $A1$ tabs ✓",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_sAds": {
+  "message": "Ads & trackers blocked"
+ },
+ "d_sYt": {
+  "message": "YouTube ads skipped"
+ },
+ "d_sNag": {
+  "message": "Anti-adblock pop-ups removed"
+ },
+ "d_sPop": {
+  "message": "Pop-up tabs closed"
+ },
+ "d_last7": {
+  "message": "Last 7 days"
+ },
+ "d_active": {
+  "message": "Active protection"
+ },
+ "d_since": {
+  "message": "Counting since $A1$. Updated every minute.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_sinceNone": {
+  "message": "Statistics start as you browse. Updated every minute."
+ },
+ "d_activeLine": {
+  "message": "$A1$ filter lists active with $A2$ blocking rules · level: $A3$.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   },
+   "a2": {
+    "content": "$2"
+   },
+   "a3": {
+    "content": "$3"
+   }
+  }
+ },
+ "d_listDate": {
+  "message": "Lists from $A1$.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_isOff": {
+  "message": "Protection is switched off."
+ },
+ "d_fail": {
+  "message": "Could not switch on: $A1$. Chrome shares one rule limit between all extensions, and it is full. This almost always means another ad blocker is installed: remove it at chrome://extensions, then restart the browser. Until then SerenBlock loads the ad lists first.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_master": {
+  "message": "SerenBlock protection"
+ },
+ "d_masterP": {
+  "message": "Master switch for everything."
+ },
+ "d_level": {
+  "message": "Filtering level"
+ },
+ "d_levelP": {
+  "message": "Higher levels remove more, but have a slightly higher chance of breaking a page."
+ },
+ "d_basic": {
+  "message": "Basic"
+ },
+ "d_basicP": {
+  "message": "Blocks ad and tracker requests only. Fastest, safest."
+ },
+ "d_optimal": {
+  "message": "Optimal"
+ },
+ "d_rec": {
+  "message": "recommended"
+ },
+ "d_optimalP": {
+  "message": "Adds site-specific clean-up and anti-adblock fixes."
+ },
+ "d_complete": {
+  "message": "Complete"
+ },
+ "d_completeP": {
+  "message": "Also hides leftover ad placeholders on every site."
+ },
+ "d_extras": {
+  "message": "Extras"
+ },
+ "d_x1": {
+  "message": "Skip YouTube video ads"
+ },
+ "d_x1p": {
+  "message": "Jumps to the end of video ads and presses Skip for you."
+ },
+ "d_x2": {
+  "message": "Remove “AdBlock detected” pop-ups"
+ },
+ "d_x2p": {
+  "message": "Removes anti-adblock walls and unlocks scrolling."
+ },
+ "d_x3": {
+  "message": "Close pop-up ad tabs"
+ },
+ "d_x3p": {
+  "message": "Closes new tabs opened by known pop-up ad networks."
+ },
+ "d_x4": {
+  "message": "Close empty ad spaces"
+ },
+ "d_x4p": {
+  "message": "Removes the blank boxes left behind by blocked ads."
+ },
+ "d_x5": {
+  "message": "Mute Twitch ads"
+ },
+ "d_x5p": {
+  "message": "Twitch ads are part of the stream and cannot be removed. SerenBlock mutes and covers them."
+ },
+ "d_x6": {
+  "message": "Hide cookie banners"
+ },
+ "d_x6p": {
+  "message": "Hides most “accept cookies” pop-ups. A few sites may need them to work."
+ },
+ "d_x7": {
+  "message": "Show blocked count on the icon"
+ },
+ "d_x7p": {
+  "message": "The small number on the toolbar icon."
+ },
+ "d_keys": {
+  "message": "Keyboard shortcuts"
+ },
+ "d_k1": {
+  "message": "pause or resume on the current site"
+ },
+ "d_k2": {
+  "message": "pick an element to block. Change them at"
+ },
+ "d_budget": {
+  "message": "Chrome lets extensions use a limited number of rules. Room left: $A1$ rules.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_nRules": {
+  "message": "$A1$ rules",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_limit": {
+  "message": "rule limit reached"
+ },
+ "d_gAds": {
+  "message": "Ads"
+ },
+ "d_gPrivacy": {
+  "message": "Privacy"
+ },
+ "d_gSecurity": {
+  "message": "Security"
+ },
+ "d_gAnnoy": {
+  "message": "Annoyances (cookie banners, pop-ups, widgets)"
+ },
+ "d_gSocial": {
+  "message": "Social media"
+ },
+ "d_gRegional": {
+  "message": "Languages"
+ },
+ "d_dom": {
+  "message": "Blocked domains"
+ },
+ "d_domP": {
+  "message": "One domain per line. Every request to these domains is blocked on all sites."
+ },
+ "d_save": {
+  "message": "Save"
+ },
+ "d_saved": {
+  "message": "Saved ✓"
+ },
+ "d_hid": {
+  "message": "Hidden elements"
+ },
+ "d_hidP": {
+  "message": "Created with “Block an element”. Remove a rule to show the element again."
+ },
+ "d_hidNone": {
+  "message": "Nothing yet. Right-click a page → “Block an element on this page…”."
+ },
+ "d_remove": {
+  "message": "Remove"
+ },
+ "d_sitesP": {
+  "message": "SerenBlock is paused on these sites. Ads are shown there."
+ },
+ "d_addSite": {
+  "message": "Add site"
+ },
+ "d_sitesNone": {
+  "message": "No allowed sites. SerenBlock is active everywhere."
+ },
+ "d_yt": {
+  "message": "Allowed YouTube channels"
+ },
+ "d_ytP": {
+  "message": "Ads play on these channels, so their creators get paid. Add one from the popup while watching its video."
+ },
+ "d_ytNone": {
+  "message": "No channels yet."
+ },
+ "d_modes": {
+  "message": "Sites with their own mode"
+ },
+ "d_modesP": {
+  "message": "Set from the popup with “Still seeing ads” or “Page looks broken”."
+ },
+ "d_modesNone": {
+  "message": "None. All sites use the level from “Protection”."
+ },
+ "d_strong": {
+  "message": "Strongest mode"
+ },
+ "d_gentle": {
+  "message": "Gentle mode"
+ },
+ "d_exp": {
+  "message": "Export / import settings"
+ },
+ "d_expP": {
+  "message": "Move your lists, rules and allowed sites to another computer."
+ },
+ "d_expB": {
+  "message": "Export to file"
+ },
+ "d_impB": {
+  "message": "Import from file"
+ },
+ "d_imported": {
+  "message": "Imported ✓"
+ },
+ "d_impFail": {
+  "message": "Could not import: $A1$",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_reset": {
+  "message": "Reset"
+ },
+ "d_resetStats": {
+  "message": "Reset statistics"
+ },
+ "d_resetAll": {
+  "message": "Reset all settings"
+ },
+ "d_sure": {
+  "message": "Click again to confirm"
+ },
+ "d_ab1": {
+  "message": "No tracking. No data collection. No “acceptable ads”. Nothing leaves your browser."
+ },
+ "d_ab2": {
+  "message": "SerenBlock never switches itself off and never whitelists advertisers. You are always in control."
+ },
+ "d_cred": {
+  "message": "Credits & licences"
+ },
+ "d_credP": {
+  "message": "SerenBlock is free software under the GNU GPL v3. Blocking rules come from community filter lists, used under their own licences:"
+ },
+ "d_credF": {
+  "message": "See LICENSE.txt and THIRD-PARTY.txt inside the extension folder."
+ },
+ "k_start": {
+  "message": "Click anything on the page to block it."
+ },
+ "k_chosen": {
+  "message": "This will be hidden on this site:"
+ },
+ "k_wider": {
+  "message": "Wider"
+ },
+ "k_block": {
+  "message": "Block"
+ },
+ "k_cancel": {
+  "message": "Cancel (Esc)"
+ },
+ "d_theme": {
+  "message": "Appearance"
+ },
+ "d_themeP": {
+  "message": "Colours of the popup and this page."
+ },
+ "d_dark": {
+  "message": "Dark"
+ },
+ "d_light": {
+  "message": "Light"
+ },
+ "d_auto": {
+  "message": "Match system"
+ }
+}

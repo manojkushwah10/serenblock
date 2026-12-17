@@ -1,0 +1,65 @@
+body { position: relative; width: 360px; padding: 14px 16px 12px; font-size: 13px; line-height: 1.45; }
+body::before { content: ""; position: absolute; inset: 0 0 auto; height: 250px; background: var(--glow); pointer-events: none; transition: opacity .3s; }
+body > * { position: relative; }
+body.off::before, body.paused::before { opacity: 0; }
+
+.top { display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.logo { width: 34px; height: 34px; }
+.name { font-size: 15px; font-weight: 600; letter-spacing: -.01em; }
+.tag { font-size: 12px; color: var(--muted); }
+
+/* Hero: pill + badi patli heading */
+.status { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 16px 0 16px; text-align: center; }
+.pill { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; padding: 5px 12px; border-radius: 999px;
+  border: 1px solid var(--line); background: color-mix(in srgb, var(--card) 70%, transparent);
+  font: 10.5px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.dot { flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--copper-hi); box-shadow: 0 0 0 3px #d97a4238; }
+.status-title { font-size: 31px; line-height: 1.15; font-weight: 300; letter-spacing: -.03em; word-spacing: .08em; text-wrap: balance; }
+:lang(hi) .status-title { letter-spacing: 0; font-size: 28px; line-height: 1.3; }
+body.off .dot, body.paused .dot { background: var(--muted); box-shadow: none; }
+body.off .status-title, body.paused .status-title { color: var(--muted); }
+
+.stats, .site, .help, .cookie, .notice { border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); }
+.stat { padding: 10px 12px; min-width: 0; }
+.stat + .stat { border-left: 1px solid var(--line); }
+.num { font-size: 24px; line-height: 1.2; font-weight: 300; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.stat .label { margin-top: 5px; font-size: 9.5px; line-height: 1.45; letter-spacing: .03em; hyphens: auto; overflow-wrap: break-word; }
+:lang(hi) .stat .label { font-size: 11px; }
+body.off .num { color: var(--muted); }
+
+.site { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; padding: 10px 14px; }
+.site-info { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.favicon { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--raised); color: var(--accent-text); font: 500 13px var(--mono); text-transform: uppercase; }
+.site-text { min-width: 0; }
+.host { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.site-sub { font-size: 12px; color: var(--muted); }
+body.off .site, body.off .cookie { opacity: .5; pointer-events: none; }
+
+.quick, .help-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.quick { margin-top: 8px; }
+.quick button, .help-btns button { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 8px 12px;
+  border: 1px solid var(--line-strong); border-radius: 999px; background: transparent; cursor: pointer; font: 500 12.5px/1.25 var(--sans); transition: border-color .15s, background .15s; }
+.quick button:hover, .help-btns button:hover { border-color: var(--copper); background: var(--tint); }
+.quick button:disabled { opacity: .45; cursor: default; }
+.quick svg { flex: none; }
+#pickBtn:not(:disabled) { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+#pickBtn:not(:disabled):hover { opacity: .88; }
+
+.help { margin-top: 8px; padding: 11px 14px 12px; }
+.help-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; margin-bottom: 9px; }
+.help-title { font-weight: 500; }
+.help-msg { margin-top: 10px; font-size: 12px; color: var(--muted); }
+.help-links { display: flex; justify-content: flex-end; gap: 14px; margin-left: auto; }
+.help-links button { border: 0; background: none; padding: 0; cursor: pointer; color: var(--muted); font: 12px var(--sans); }
+.help-links button:hover { color: var(--accent-text); }
+
+.cookie { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; padding: 9px 14px; font-weight: 500; cursor: pointer; }
+.cookie small { display: block; max-width: 230px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 400; font-size: 12px; color: var(--muted); }
+
+.notice { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; padding: 10px 10px 10px 14px; font-size: 12px; color: var(--muted); border-color: color-mix(in srgb, var(--copper) 45%, transparent); }
+footer { display: flex; justify-content: center; gap: 8px; margin-top: 10px; font-size: 11px; color: var(--muted); }
+/* Chrome popup 600px se lamba nahi hota: YouTube par ek row zyada hai, to cookie wali row chhoti */
+#channelRow:not([hidden]) + .cookie small { display: none; }

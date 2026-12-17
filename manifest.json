@@ -1,0 +1,253 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_appName__",
+  "short_name": "SerenBlock",
+  "version": "2.3.0",
+  "default_locale": "en",
+  "description": "__MSG_appDesc__",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "__MSG_titleOn__",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "storage",
+    "scripting",
+    "webNavigation",
+    "contextMenus",
+    "alarms"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ad_rules",
+        "enabled": true,
+        "path": "rules.json"
+      },
+      {
+        "id": "f1",
+        "enabled": false,
+        "path": "rulesets/1.json"
+      },
+      {
+        "id": "f2",
+        "enabled": true,
+        "path": "rulesets/2.json"
+      },
+      {
+        "id": "f3",
+        "enabled": true,
+        "path": "rulesets/3.json"
+      },
+      {
+        "id": "f4",
+        "enabled": false,
+        "path": "rulesets/4.json"
+      },
+      {
+        "id": "f6",
+        "enabled": false,
+        "path": "rulesets/6.json"
+      },
+      {
+        "id": "f7",
+        "enabled": false,
+        "path": "rulesets/7.json"
+      },
+      {
+        "id": "f8",
+        "enabled": false,
+        "path": "rulesets/8.json"
+      },
+      {
+        "id": "f9",
+        "enabled": false,
+        "path": "rulesets/9.json"
+      },
+      {
+        "id": "f13",
+        "enabled": false,
+        "path": "rulesets/13.json"
+      },
+      {
+        "id": "f16",
+        "enabled": false,
+        "path": "rulesets/16.json"
+      },
+      {
+        "id": "f17",
+        "enabled": true,
+        "path": "rulesets/17.json"
+      },
+      {
+        "id": "f18",
+        "enabled": false,
+        "path": "rulesets/18.json"
+      },
+      {
+        "id": "f19",
+        "enabled": false,
+        "path": "rulesets/19.json"
+      },
+      {
+        "id": "f20",
+        "enabled": false,
+        "path": "rulesets/20.json"
+      },
+      {
+        "id": "f21",
+        "enabled": false,
+        "path": "rulesets/21.json"
+      },
+      {
+        "id": "f22",
+        "enabled": false,
+        "path": "rulesets/22.json"
+      },
+      {
+        "id": "f23",
+        "enabled": false,
+        "path": "rulesets/23.json"
+      },
+      {
+        "id": "f109",
+        "enabled": false,
+        "path": "rulesets/109.json"
+      },
+      {
+        "id": "f112",
+        "enabled": false,
+        "path": "rulesets/112.json"
+      },
+      {
+        "id": "f120",
+        "enabled": false,
+        "path": "rulesets/120.json"
+      },
+      {
+        "id": "f214",
+        "enabled": false,
+        "path": "rulesets/214.json"
+      },
+      {
+        "id": "f224",
+        "enabled": false,
+        "path": "rulesets/224.json"
+      },
+      {
+        "id": "f227",
+        "enabled": false,
+        "path": "rulesets/227.json"
+      },
+      {
+        "id": "f253",
+        "enabled": true,
+        "path": "rulesets/253.json"
+      },
+      {
+        "id": "f256",
+        "enabled": false,
+        "path": "rulesets/256.json"
+      },
+      {
+        "id": "f257",
+        "enabled": true,
+        "path": "rulesets/257.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "exclude_matches": [
+        "*://*.youtube.com/*",
+        "*://*.youtube-nocookie.com/*"
+      ],
+      "js": [
+        "settings.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.youtube-nocookie.com/*"
+      ],
+      "js": [
+        "settings.js",
+        "youtube.js"
+      ],
+      "css": [
+        "youtube.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "*://*.twitch.tv/*"
+      ],
+      "js": [
+        "twitch.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "stubs/*",
+        "web-accessible-resources/redirects/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ],
+      "use_dynamic_url": true
+    }
+  ],
+  "options_ui": {
+    "page": "dashboard.html",
+    "open_in_tab": true
+  },
+  "commands": {
+    "toggle-site": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "__MSG_cmdToggle__"
+    },
+    "pick-element": {
+      "suggested_key": {
+        "default": "Alt+Shift+E"
+      },
+      "description": "__MSG_cmdPick__"
+    }
+  },
+  "minimum_chrome_version": "121"
+}

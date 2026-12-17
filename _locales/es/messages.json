@@ -1,0 +1,163 @@
+{
+ "appName": {
+  "message": "SerenBlock: bloquea anuncios, pop-ups y avisos de cookies"
+ },
+ "appDesc": {
+  "message": "Bloquea anuncios, rastreadores, ventanas emergentes, avisos de cookies y anuncios de YouTube. Gratis y sin rastreo."
+ },
+ "cmdToggle": {
+  "message": "Pausar o reanudar SerenBlock en este sitio"
+ },
+ "cmdPick": {
+  "message": "Elegir un elemento para bloquear"
+ },
+ "menuPick": {
+  "message": "Bloquear un elemento de esta página…"
+ },
+ "menuPause": {
+  "message": "Pausar / reanudar SerenBlock en este sitio"
+ },
+ "menuDash": {
+  "message": "Abrir los ajustes de SerenBlock"
+ },
+ "titleOff": {
+  "message": "SerenBlock: desactivado"
+ },
+ "titleOn": {
+  "message": "SerenBlock: bloqueando anuncios"
+ },
+ "titlePaused": {
+  "message": "SerenBlock: en pausa en este sitio"
+ },
+ "twitchCover": {
+  "message": "Anuncio silenciado por SerenBlock. La transmisión volverá pronto."
+ },
+ "p_tag": {
+  "message": "Navega en calma, sin anuncios"
+ },
+ "p_masterTitle": {
+  "message": "Activar o desactivar SerenBlock"
+ },
+ "p_onTitle": {
+  "message": "Protección activada"
+ },
+ "p_onSub": {
+  "message": "Se bloquean anuncios y ventanas emergentes"
+ },
+ "p_offTitle": {
+  "message": "Protección desactivada"
+ },
+ "p_offSub": {
+  "message": "Actívala para bloquear anuncios en todas partes"
+ },
+ "p_pausedTitle": {
+  "message": "En pausa en este sitio"
+ },
+ "p_pausedSub": {
+  "message": "Este sitio puede mostrar anuncios"
+ },
+ "p_stPage": {
+  "message": "Bloqueados en esta página"
+ },
+ "p_stYt": {
+  "message": "Anuncios de YouTube omitidos"
+ },
+ "p_stTotal": {
+  "message": "Bloqueados en total"
+ },
+ "p_siteTitle": {
+  "message": "Bloquear anuncios en este sitio"
+ },
+ "p_siteOn": {
+  "message": "Bloqueando anuncios aquí"
+ },
+ "p_thisPage": {
+  "message": "Esta página"
+ },
+ "p_notHere": {
+  "message": "No disponible en páginas del navegador"
+ },
+ "p_pick": {
+  "message": "Bloquear elemento"
+ },
+ "p_settings": {
+  "message": "Ajustes"
+ },
+ "p_helpTitle": {
+  "message": "¿Algo va mal en este sitio?"
+ },
+ "p_ads": {
+  "message": "Sigo viendo anuncios"
+ },
+ "p_broken": {
+  "message": "La página se ve mal"
+ },
+ "p_reset": {
+  "message": "Volver al modo normal"
+ },
+ "p_report": {
+  "message": "Copiar informe"
+ },
+ "p_cookies": {
+  "message": "Ocultar avisos de cookies"
+ },
+ "p_cookiesSub": {
+  "message": "Gratis, en todos los sitios"
+ },
+ "p_channel": {
+  "message": "Permitir anuncios en este canal"
+ },
+ "p_notice": {
+  "message": "Los cambios se aplican al recargar."
+ },
+ "p_reload": {
+  "message": "Recargar"
+ },
+ "p_foot": {
+  "message": "Sin rastreo. Sin recogida de datos."
+ },
+ "p_strong": {
+  "message": "El modo más fuerte está activo en este sitio."
+ },
+ "p_gentle": {
+  "message": "El modo suave está activo en este sitio."
+ },
+ "p_applying": {
+  "message": "Aplicando y recargando…"
+ },
+ "p_failed": {
+  "message": "No se pudo cambiar este sitio. Recarga la página."
+ },
+ "p_adsMax": {
+  "message": "Este sitio ya usa el modo más fuerte. Usa «$A1$» para quitar lo que quede.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "p_brokenMax": {
+  "message": "Ya está en modo suave. Si sigue mal, desactiva SerenBlock para este sitio arriba."
+ },
+ "p_copied": {
+  "message": "Copiado. Pégalo en tu mensaje al soporte."
+ },
+ "p_copyFail": {
+  "message": "No se pudo copiar el informe."
+ },
+ "k_start": {
+  "message": "Haz clic en lo que quieras bloquear."
+ },
+ "k_chosen": {
+  "message": "Esto se ocultará en este sitio:"
+ },
+ "k_wider": {
+  "message": "Más amplio"
+ },
+ "k_block": {
+  "message": "Bloquear"
+ },
+ "k_cancel": {
+  "message": "Cancelar (Esc)"
+ }
+}
