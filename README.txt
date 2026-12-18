@@ -1,4 +1,4 @@
-SerenBlock — Ad Blocker  (v2.3.0)
+SerenBlock — Ad Blocker  (v1.0.0)
 Calm, ad-free browsing
 ==============================
 

@@ -6,48 +6,57 @@
 
 :root {
   color-scheme: dark;
-  --bg: #0b0b0d; --card: #131316; --raised: #17171a; --line: #ffffff14; --line-strong: #ffffff2b;
-  --fg: #f4f2ef; --muted: #8d8a86;
-  --copper: #d97a42; --copper-hi: #e8925a; --accent-text: #e8925a;
-  --copper-grad: linear-gradient(135deg, #b9622f, #e8925a); --tint: #d97a4217;
-  --glow: radial-gradient(60% 100% at 50% 0%, #d97a4247, transparent 72%);
-  --track: #2b2b30; --danger: #f0786a; --ok: var(--copper-hi);
+  --bg: #0a0f12; --side: #0c1216; --card: #10181c; --raised: #152026; --hover: #16232a;
+  --line: #ffffff12; --line-strong: #ffffff24;
+  --fg: #eef4f3; --fg-2: #c3cecc; --muted: #879794;
+  --accent: #14b8a6; --accent-hi: #2dd4bf; --accent-text: #5eead4;
+  --accent-grad: linear-gradient(135deg, #0f8f80, #22c3ad); --tint: #14b8a61a; --tint-strong: #14b8a630;
+  --glow: radial-gradient(60% 100% at 50% 0%, #14b8a630, transparent 72%);
+  --track: #263339; --danger: #f87171; --danger-tint: #f8717114; --ok: var(--accent-hi);
+  --shadow: 0 1px 0 #ffffff08 inset, 0 1px 2px #0000004d;
+  --r-sm: 8px; --r: 10px; --r-lg: 14px;
   --sans: "Jakarta", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "Plex Mono", ui-monospace, Menlo, Consolas, monospace;
 }
 :root[data-theme="light"] {
   color-scheme: light;
-  --bg: #ffffff; --card: #ffffff; --raised: #f7f6f4; --line: #e6e3df; --line-strong: #cfcac4;
-  --fg: #16151a; --muted: #5f5c58;
-  --accent-text: #a5532a; --tint: #d97a4214;
-  --glow: radial-gradient(60% 100% at 50% 0%, #e8925a3d, transparent 72%);
-  --track: #d3cec8; --danger: #b3321f;
+  --bg: #f4f7f7; --side: #ffffff; --card: #ffffff; --raised: #eef3f3; --hover: #eaf1f0;
+  --line: #e0e8e7; --line-strong: #c9d5d3;
+  --fg: #0f1a1c; --fg-2: #33444a; --muted: #5d6e72;
+  --accent-text: #0f766e; --tint: #14b8a612; --tint-strong: #14b8a626;
+  --glow: radial-gradient(60% 100% at 50% 0%, #2dd4bf26, transparent 72%);
+  --track: #cdd8d7; --danger: #b91c1c; --danger-tint: #b91c1c0d;
+  --shadow: 0 1px 2px #0a1f1c0f, 0 1px 1px #0a1f1c08;
 }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
 button, input, textarea { font-family: inherit; color: inherit; }
-:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+::selection { background: var(--tint-strong); }
 
-/* Chhote mono label, jaise website par. Devanagari me akshar ke beech jagah nahi dete: shabd toot jaate hain. */
-.label { font-family: var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+/* Chhote label: sans, sentence case, padhne me aasaan */
+.label { font-size: 11.5px; line-height: 1.35; font-weight: 500; color: var(--muted); }
 :lang(hi) .label, :lang(hi) .pill, :lang(hi) .group-title, :lang(hi) .brand .tag, :lang(hi) nav a { font-family: var(--sans); letter-spacing: 0; }
 
 .switch { position: relative; display: inline-block; cursor: pointer; flex: none; }
 .switch input { position: absolute; opacity: 0; width: 0; height: 0; }
-.track { display: block; width: 40px; height: 22px; border-radius: 999px; background: var(--track); transition: background .2s; }
+.track { display: block; width: 38px; height: 22px; border-radius: 999px; background: var(--track); transition: background .2s; }
 .thumb { position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff;
-  box-shadow: 0 1px 3px #0006; transition: transform .2s cubic-bezier(0, 0, .2, 1); }
-.switch input:checked + .track { background: var(--copper-grad); }
-.switch input:checked + .track .thumb { transform: translateX(18px); }
-.switch input:focus-visible + .track { outline: 2px solid var(--copper); outline-offset: 2px; }
+  box-shadow: 0 1px 2px #0005, 0 0 0 .5px #0000001a; transition: transform .2s cubic-bezier(.3, 0, .2, 1); }
+.switch input:checked + .track { background: var(--accent-grad); }
+.switch input:checked + .track .thumb { transform: translateX(16px); }
+.switch input:focus-visible + .track { outline: 2px solid var(--accent); outline-offset: 2px; }
 .switch input:disabled + .track { opacity: .45; cursor: default; }
 
-.btn { border: 1px solid var(--fg); border-radius: 999px; padding: 9px 18px; cursor: pointer; white-space: nowrap;
-  font: 500 13px var(--sans); background: var(--fg); color: var(--bg); transition: opacity .15s, border-color .15s, background .15s; }
-.btn:hover { opacity: .88; }
-.btn.ghost { background: transparent; color: var(--fg); border-color: var(--line-strong); }
-.btn.ghost:hover { opacity: 1; border-color: var(--copper); }
-.btn.danger { background: transparent; color: var(--danger); border-color: color-mix(in srgb, var(--danger) 45%, transparent); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px;
+  border: 1px solid var(--fg); border-radius: var(--r); padding: 8px 16px; cursor: pointer; white-space: nowrap;
+  font: 600 13px var(--sans); background: var(--fg); color: var(--bg); transition: opacity .15s, border-color .15s, background .15s, color .15s; }
+.btn:hover { opacity: .9; }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn.ghost { background: var(--card); color: var(--fg); border-color: var(--line-strong); font-weight: 500; }
+.btn.ghost:hover { opacity: 1; border-color: var(--accent); background: var(--tint); }
+.btn.danger { background: transparent; color: var(--danger); border-color: color-mix(in srgb, var(--danger) 40%, transparent); font-weight: 500; }
+.btn.danger:hover { opacity: 1; background: var(--danger-tint); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

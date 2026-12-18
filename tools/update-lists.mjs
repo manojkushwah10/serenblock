@@ -1,6 +1,6 @@
 // Filter lists ko taaza karna: AdGuard ke @adguard/dnr-rulesets npm package se.
 //   node tools/update-lists.mjs            naya package download karke sab kuch dobara banao
-//   node tools/update-lists.mjs --bump     saath me manifest ka version bhi badhao (2.3.0 -> 2.3.1)
+//   node tools/update-lists.mjs --bump     saath me manifest ka version bhi badhao (1.0.0 -> 1.0.1)
 //   node tools/update-lists.mjs --from DIR pehle se khola hua package use karo
 //   node tools/update-lists.mjs --out DIR  project ke bajaye DIR me likho (jaanch ke liye)
 //   --force                                koi list achanak bahut chhoti ho jaye tab bhi likho

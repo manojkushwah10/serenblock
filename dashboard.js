@@ -5,9 +5,9 @@ const el = (tag, props = {}, ...kids) => {
   return n;
 };
 // Dashboard English aur Hindi me hai: tareekh bhi usi bhasha me
-const LOCALE = chrome.i18n.getUILanguage().startsWith("hi") ? "hi-IN" : "en-US";
+const LOCALE = UI_LOCALE;
 let build = null;
-const fmt = (n) => (Number(n) || 0).toLocaleString("en-US");
+const fmt = (n) => (Number(n) || 0).toLocaleString(LOCALE);
 const GROUPS = {
   ads: t("d_gAds"), privacy: t("d_gPrivacy"), security: t("d_gSecurity"),
   annoyances: t("d_gAnnoy"), social: t("d_gSocial"), regional: t("d_gRegional")
@@ -58,10 +58,10 @@ async function render() {
     days.push([d.toISOString().slice(0, 10), d.toLocaleDateString(LOCALE, { weekday: "short" })]);
   }
   const max = Math.max(1, ...days.map(([k]) => stats.days?.[k] || 0));
-  days.forEach(([k, label]) => {
+  days.forEach(([k, label], i) => {
     const v = stats.days?.[k] || 0;
     const bar = el("i"); bar.style.setProperty("--v", v / max);
-    chart.append(el("div", { className: "bar" }, el("b", { textContent: fmt(v) }), bar, el("span", { textContent: label })));
+    chart.append(el("div", { className: i === days.length - 1 ? "bar today" : "bar" }, el("b", { textContent: fmt(v) }), bar, el("span", { textContent: label })));
   });
   $("since").textContent = stats.since ? t("d_since", new Date(stats.since).toLocaleDateString(LOCALE, { year: "numeric", month: "short", day: "numeric" })) : t("d_sinceNone");
 

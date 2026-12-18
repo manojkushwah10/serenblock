@@ -145,6 +145,379 @@
  "p_copyFail": {
   "message": "Não foi possível copiar o relatório."
  },
+ "d_title": {
+  "message": "SerenBlock — Configurações"
+ },
+ "d_tag": {
+  "message": "Navegação calma, sem anúncios"
+ },
+ "d_overview": {
+  "message": "Visão geral"
+ },
+ "d_protection": {
+  "message": "Proteção"
+ },
+ "d_lists": {
+  "message": "Listas de filtros"
+ },
+ "d_rules": {
+  "message": "Minhas regras"
+ },
+ "d_sites": {
+  "message": "Sites permitidos"
+ },
+ "d_backup": {
+  "message": "Backup"
+ },
+ "d_about": {
+  "message": "Sobre"
+ },
+ "d_welcome": {
+  "message": "Boas-vindas ao SerenBlock 👋"
+ },
+ "d_welcomeP": {
+  "message": "Você está protegido. Anúncios, rastreadores e pop-ups já estão sendo bloqueados — nada para configurar."
+ },
+ "d_w1b": {
+  "message": "Fixe o ícone:"
+ },
+ "d_w1": {
+  "message": "clique no ícone de quebra-cabeça na barra de ferramentas e depois no alfinete ao lado do SerenBlock."
+ },
+ "d_w2b": {
+  "message": "Sobrou algo na página?"
+ },
+ "d_w2": {
+  "message": "Clique com o botão direito → “Bloquear um elemento desta página…”."
+ },
+ "d_w3b": {
+  "message": "Um site parece quebrado?"
+ },
+ "d_w3": {
+  "message": "Abra o pop-up e toque em “A página está quebrada”."
+ },
+ "d_w4b": {
+  "message": "Sem premium, sem teste grátis, sem pedidos de avaliação."
+ },
+ "d_w4": {
+  "message": "Tudo é gratuito."
+ },
+ "d_gotIt": {
+  "message": "Entendi"
+ },
+ "d_reloadTabs": {
+  "message": "Recarregar abas abertas"
+ },
+ "d_cookiesToo": {
+  "message": "Ocultar também avisos de cookies"
+ },
+ "d_reloadNote": {
+  "message": "As abas abertas antes da instalação ficam protegidas após recarregar. Textos digitados nelas e não salvos serão perdidos."
+ },
+ "d_cookiesDone": {
+  "message": "Avisos de cookies ocultos ✓"
+ },
+ "d_tabsDone": {
+  "message": "$A1$ abas recarregadas ✓",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_sAds": {
+  "message": "Anúncios e rastreadores bloqueados"
+ },
+ "d_sYt": {
+  "message": "Anúncios do YouTube pulados"
+ },
+ "d_sNag": {
+  "message": "Pop-ups anti-adblock removidos"
+ },
+ "d_sPop": {
+  "message": "Abas pop-up fechadas"
+ },
+ "d_last7": {
+  "message": "Últimos 7 dias"
+ },
+ "d_active": {
+  "message": "Proteção ativa"
+ },
+ "d_since": {
+  "message": "Contando desde $A1$. Atualizado a cada minuto.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_sinceNone": {
+  "message": "As estatísticas começam conforme você navega. Atualizado a cada minuto."
+ },
+ "d_activeLine": {
+  "message": "$A1$ listas de filtros ativas com $A2$ regras de bloqueio · nível: $A3$.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   },
+   "a2": {
+    "content": "$2"
+   },
+   "a3": {
+    "content": "$3"
+   }
+  }
+ },
+ "d_listDate": {
+  "message": "Listas de $A1$.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_isOff": {
+  "message": "A proteção está desativada."
+ },
+ "d_fail": {
+  "message": "Não foi possível ativar: $A1$. O Chrome compartilha um único limite de regras entre todas as extensões, e ele está cheio. Isso quase sempre significa que outro bloqueador de anúncios está instalado: remova-o em chrome://extensions e reinicie o navegador. Até lá, o SerenBlock carrega primeiro as listas de anúncios.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_master": {
+  "message": "Proteção do SerenBlock"
+ },
+ "d_masterP": {
+  "message": "Interruptor geral para tudo."
+ },
+ "d_level": {
+  "message": "Nível de filtragem"
+ },
+ "d_levelP": {
+  "message": "Níveis mais altos removem mais, mas têm uma chance um pouco maior de quebrar uma página."
+ },
+ "d_basic": {
+  "message": "Básico"
+ },
+ "d_basicP": {
+  "message": "Bloqueia apenas requisições de anúncios e rastreadores. Mais rápido e seguro."
+ },
+ "d_optimal": {
+  "message": "Ideal"
+ },
+ "d_rec": {
+  "message": "recomendado"
+ },
+ "d_optimalP": {
+  "message": "Adiciona limpeza específica por site e correções anti-adblock."
+ },
+ "d_complete": {
+  "message": "Completo"
+ },
+ "d_completeP": {
+  "message": "Também oculta espaços de anúncios restantes em todos os sites."
+ },
+ "d_extras": {
+  "message": "Extras"
+ },
+ "d_x1": {
+  "message": "Pular anúncios em vídeos do YouTube"
+ },
+ "d_x1p": {
+  "message": "Avança até o fim dos anúncios em vídeo e clica em Pular para você."
+ },
+ "d_x2": {
+  "message": "Remover pop-ups de “AdBlock detectado”"
+ },
+ "d_x2p": {
+  "message": "Remove bloqueios anti-adblock e libera a rolagem."
+ },
+ "d_x3": {
+  "message": "Fechar abas de anúncios pop-up"
+ },
+ "d_x3p": {
+  "message": "Fecha novas abas abertas por redes conhecidas de anúncios pop-up."
+ },
+ "d_x4": {
+  "message": "Fechar espaços vazios de anúncios"
+ },
+ "d_x4p": {
+  "message": "Remove as caixas em branco deixadas por anúncios bloqueados."
+ },
+ "d_x5": {
+  "message": "Silenciar anúncios da Twitch"
+ },
+ "d_x5p": {
+  "message": "Os anúncios da Twitch fazem parte da transmissão e não podem ser removidos. O SerenBlock os silencia e cobre."
+ },
+ "d_x6": {
+  "message": "Ocultar avisos de cookies"
+ },
+ "d_x6p": {
+  "message": "Oculta a maioria dos pop-ups de “aceitar cookies”. Alguns sites podem precisar deles para funcionar."
+ },
+ "d_x7": {
+  "message": "Mostrar contagem no ícone"
+ },
+ "d_x7p": {
+  "message": "O pequeno número no ícone da barra de ferramentas."
+ },
+ "d_keys": {
+  "message": "Atalhos de teclado"
+ },
+ "d_k1": {
+  "message": "pausar ou retomar no site atual"
+ },
+ "d_k2": {
+  "message": "escolher um elemento para bloquear. Altere-os em"
+ },
+ "d_budget": {
+  "message": "O Chrome permite que as extensões usem um número limitado de regras. Espaço restante: $A1$ regras.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_nRules": {
+  "message": "$A1$ regras",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_limit": {
+  "message": "limite de regras atingido"
+ },
+ "d_gAds": {
+  "message": "Anúncios"
+ },
+ "d_gPrivacy": {
+  "message": "Privacidade"
+ },
+ "d_gSecurity": {
+  "message": "Segurança"
+ },
+ "d_gAnnoy": {
+  "message": "Incômodos (avisos de cookies, pop-ups, widgets)"
+ },
+ "d_gSocial": {
+  "message": "Redes sociais"
+ },
+ "d_gRegional": {
+  "message": "Idiomas"
+ },
+ "d_dom": {
+  "message": "Domínios bloqueados"
+ },
+ "d_domP": {
+  "message": "Um domínio por linha. Todas as requisições a esses domínios são bloqueadas em todos os sites."
+ },
+ "d_save": {
+  "message": "Salvar"
+ },
+ "d_saved": {
+  "message": "Salvo ✓"
+ },
+ "d_hid": {
+  "message": "Elementos ocultos"
+ },
+ "d_hidP": {
+  "message": "Criados com “Bloquear elemento”. Remova uma regra para mostrar o elemento de novo."
+ },
+ "d_hidNone": {
+  "message": "Nada ainda. Clique com o botão direito na página → “Bloquear um elemento desta página…”."
+ },
+ "d_remove": {
+  "message": "Remover"
+ },
+ "d_sitesP": {
+  "message": "O SerenBlock está pausado nestes sites. Neles, os anúncios são exibidos."
+ },
+ "d_addSite": {
+  "message": "Adicionar site"
+ },
+ "d_sitesNone": {
+  "message": "Nenhum site permitido. O SerenBlock está ativo em todos os sites."
+ },
+ "d_yt": {
+  "message": "Canais do YouTube permitidos"
+ },
+ "d_ytP": {
+  "message": "Os anúncios são exibidos nesses canais, para que os criadores sejam pagos. Adicione um pelo pop-up enquanto assiste a um vídeo dele."
+ },
+ "d_ytNone": {
+  "message": "Nenhum canal ainda."
+ },
+ "d_modes": {
+  "message": "Sites com modo próprio"
+ },
+ "d_modesP": {
+  "message": "Definido no pop-up com “Ainda vejo anúncios” ou “A página está quebrada”."
+ },
+ "d_modesNone": {
+  "message": "Nenhum. Todos os sites usam o nível de “Proteção”."
+ },
+ "d_strong": {
+  "message": "Modo mais forte"
+ },
+ "d_gentle": {
+  "message": "Modo leve"
+ },
+ "d_exp": {
+  "message": "Exportar / importar configurações"
+ },
+ "d_expP": {
+  "message": "Leve suas listas, regras e sites permitidos para outro computador."
+ },
+ "d_expB": {
+  "message": "Exportar para arquivo"
+ },
+ "d_impB": {
+  "message": "Importar de arquivo"
+ },
+ "d_imported": {
+  "message": "Importado ✓"
+ },
+ "d_impFail": {
+  "message": "Não foi possível importar: $A1$",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_reset": {
+  "message": "Redefinir"
+ },
+ "d_resetStats": {
+  "message": "Redefinir estatísticas"
+ },
+ "d_resetAll": {
+  "message": "Redefinir todas as configurações"
+ },
+ "d_sure": {
+  "message": "Clique de novo para confirmar"
+ },
+ "d_ab1": {
+  "message": "Sem rastreamento. Sem coleta de dados. Sem “anúncios aceitáveis”. Nada sai do seu navegador."
+ },
+ "d_ab2": {
+  "message": "O SerenBlock nunca se desativa sozinho e nunca libera anunciantes. Você está sempre no controle."
+ },
+ "d_cred": {
+  "message": "Créditos e licenças"
+ },
+ "d_credP": {
+  "message": "O SerenBlock é software livre sob a GNU GPL v3. As regras de bloqueio vêm de listas de filtros da comunidade, usadas sob suas próprias licenças:"
+ },
+ "d_credF": {
+  "message": "Veja LICENSE.txt e THIRD-PARTY.txt na pasta da extensão."
+ },
  "k_start": {
   "message": "Clique no que quiser bloquear."
  },
@@ -159,5 +532,20 @@
  },
  "k_cancel": {
   "message": "Cancelar (Esc)"
+ },
+ "d_theme": {
+  "message": "Aparência"
+ },
+ "d_themeP": {
+  "message": "Cores do pop-up e desta página."
+ },
+ "d_dark": {
+  "message": "Escuro"
+ },
+ "d_light": {
+  "message": "Claro"
+ },
+ "d_auto": {
+  "message": "Seguir o sistema"
  }
 }

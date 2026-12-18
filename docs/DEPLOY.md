@@ -1,4 +1,4 @@
-# SerenBlock v2.3.0 — Analysis, Optimization aur Deployment Guide
+# SerenBlock v1.0.0 — Analysis, Optimization aur Deployment Guide
 
 ## 1. Ad blocker extensions kaise kaam karti hain (research)
 
@@ -95,7 +95,7 @@ dailymail.co.uk ne headless Chrome ko page hi nahi diya, isliye uska nateeja nah
 2. Account settings me **publisher name**, contact email verify karein. EU ke liye *trader / non-trader* declaration bharein (free, personal project ho to "non-trader").
 3. **Source code public karein**: GitHub par repo banayein (GPL ki shart). `docs/PRIVACY.md` ko GitHub Pages ya repo link se public karein.
 4. Code https://github.com/manojkushwah10/serenblock par push karein (privacy policy ka link wahin se khulta hai).
-5. Zip banayein: `sh tools/build.sh` → `dist/serenblock-2.3.0.zip`
+5. Zip banayein: `sh tools/build.sh` → `dist/serenblock-1.0.0.zip`
 6. Dashboard → **New item** → zip upload.
 7. **Store listing**, **Privacy practices**, **Distribution** tabs: `docs/STORE-LISTING.md` se copy-paste. Images `docs/store/` me taiyaar hain.
 8. Pehli baar **Unlisted** rakh kar submit karein → review ke baad link se khud install karke test → phir **Public**.

@@ -19,7 +19,7 @@
       cover.id = "serenblock-twitch-cover";
       cover.textContent = chrome.i18n.getMessage("twitchCover") || "Ad muted by SerenBlock. The stream will be back soon.";
       cover.style.cssText = "position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;padding:24px;" +
-        "text-align:center;background:radial-gradient(60% 55% at 50% 40%,#d97a4240,transparent 70%),#0b0b0d;color:#f4f2ef;font:400 20px system-ui,sans-serif;pointer-events:none";
+        "text-align:center;background:radial-gradient(60% 55% at 50% 40%,#14b8a640,transparent 70%),#0a0f12;color:#eef4f3;font:400 20px system-ui,sans-serif;pointer-events:none";
       (video.parentElement || box).append(cover);
     }
   }

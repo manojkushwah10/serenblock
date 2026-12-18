@@ -16,13 +16,9 @@ async function setSiteMode(level) {
 
 $("ver").textContent = chrome.runtime.getManifest().version;
 
-function fmt(n) {
-  n = Number(n) || 0;
-  if (n >= 1e6) return (n / 1e6).toFixed(1).replace(/\.0$/, "") + "M";
-  if (n >= 1e4) return Math.round(n / 1e3) + "K";
-  if (n >= 1e3) return (n / 1e3).toFixed(1).replace(/\.0$/, "") + "K";
-  return String(n);
-}
+// Chhota number (12K, 1,2 Mio., 48 тыс.) UI ki bhasha me
+const compact = new Intl.NumberFormat(UI_LOCALE, { notation: "compact", maximumFractionDigits: 1 });
+const fmt = (n) => compact.format(Number(n) || 0);
 
 async function pageCount() {
   if (!tab) return 0;
@@ -65,6 +61,13 @@ async function render() {
   if (host) {
     $("host").textContent = host;
     $("favicon").textContent = host[0];
+    // Tab ka apna favicon (Chrome pehle se rakhta hai); na mile to pehla akshar
+    if (/^(https?:|data:image\/)/.test(tab.favIconUrl || "")) {
+      const img = new Image();
+      img.alt = "";
+      img.onload = () => $("favicon").replaceChildren(img);
+      img.src = tab.favIconUrl;
+    }
     siteToggle.disabled = false;
     $("pickBtn").disabled = !d.enabled || paused;
     siteToggle.checked = !paused;

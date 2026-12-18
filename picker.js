@@ -8,17 +8,17 @@
   const root = host.attachShadow({ mode: "open" });
   root.innerHTML = `
     <style>
-      .box { position: fixed; pointer-events: none; border: 2px solid #e8925a; background: rgba(217,122,66,.2);
+      .box { position: fixed; pointer-events: none; border: 2px solid #2dd4bf; background: rgba(20,184,166,.2);
              border-radius: 4px; transition: all .05s; display: none; }
       .bar { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); pointer-events: auto;
-             background: #131316; color: #f4f2ef; border: 1px solid #ffffff1f; border-radius: 18px; padding: 12px 14px; max-width: min(640px, 92vw);
+             background: #10171b; color: #eef4f3; border: 1px solid #ffffff1f; border-radius: 18px; padding: 12px 14px; max-width: min(640px, 92vw);
              font: 13px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
              box-shadow: 0 12px 40px rgba(0,0,0,.35); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-      .logo { width: 22px; height: 22px; border-radius: 6px; background: linear-gradient(135deg,#b9622f,#e8925a); flex: none; }
+      .logo { width: 22px; height: 22px; border-radius: 6px; background: linear-gradient(135deg,#0f8f80,#2dd4bf); flex: none; }
       .msg { flex: 1; min-width: 160px; }
-      code { display: block; margin-top: 3px; color: #e8925a; font: 12px ui-monospace, Menlo, Consolas, monospace;
+      code { display: block; margin-top: 3px; color: #2dd4bf; font: 12px ui-monospace, Menlo, Consolas, monospace;
              max-width: 380px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-      button { border: 1px solid transparent; border-radius: 999px; padding: 7px 14px; cursor: pointer; font: 500 12px system-ui, sans-serif; }
+      button { border: 1px solid transparent; border-radius: 8px; padding: 7px 14px; cursor: pointer; font: 500 12px system-ui, sans-serif; }
       .primary { background: #f4f2ef; color: #0b0b0d; }
       .ghost { background: transparent; color: #f4f2ef; border-color: #ffffff2b; }
       [hidden] { display: none !important; }

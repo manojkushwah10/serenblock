@@ -145,6 +145,379 @@
  "p_copyFail": {
   "message": "Laporan tidak dapat disalin."
  },
+ "d_title": {
+  "message": "SerenBlock — Setelan"
+ },
+ "d_tag": {
+  "message": "Menjelajah tenang tanpa iklan"
+ },
+ "d_overview": {
+  "message": "Ringkasan"
+ },
+ "d_protection": {
+  "message": "Perlindungan"
+ },
+ "d_lists": {
+  "message": "Daftar filter"
+ },
+ "d_rules": {
+  "message": "Aturan saya"
+ },
+ "d_sites": {
+  "message": "Situs diizinkan"
+ },
+ "d_backup": {
+  "message": "Cadangan"
+ },
+ "d_about": {
+  "message": "Tentang"
+ },
+ "d_welcome": {
+  "message": "Selamat datang di SerenBlock 👋"
+ },
+ "d_welcomeP": {
+  "message": "Anda sudah terlindungi. Iklan, pelacak, dan pop-up kini diblokir — tidak perlu diatur apa pun."
+ },
+ "d_w1b": {
+  "message": "Sematkan ikon:"
+ },
+ "d_w1": {
+  "message": "klik ikon puzzle di toolbar, lalu ikon pin di samping SerenBlock."
+ },
+ "d_w2b": {
+  "message": "Ada yang tersisa di halaman?"
+ },
+ "d_w2": {
+  "message": "Klik kanan → “Blokir elemen di halaman ini…”."
+ },
+ "d_w3b": {
+  "message": "Situs tampak rusak?"
+ },
+ "d_w3": {
+  "message": "Buka popup dan tekan “Halaman tampak rusak”."
+ },
+ "d_w4b": {
+  "message": "Tanpa premium, tanpa uji coba, tanpa pop-up minta rating."
+ },
+ "d_w4": {
+  "message": "Semuanya gratis."
+ },
+ "d_gotIt": {
+  "message": "Mengerti"
+ },
+ "d_reloadTabs": {
+  "message": "Muat ulang tab yang terbuka"
+ },
+ "d_cookiesToo": {
+  "message": "Sembunyikan juga banner cookie"
+ },
+ "d_reloadNote": {
+  "message": "Tab yang dibuka sebelum pemasangan akan terlindungi setelah dimuat ulang. Teks yang Anda ketik di tab tersebut dan belum disimpan akan hilang."
+ },
+ "d_cookiesDone": {
+  "message": "Banner cookie disembunyikan ✓"
+ },
+ "d_tabsDone": {
+  "message": "$A1$ tab dimuat ulang ✓",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_sAds": {
+  "message": "Iklan & pelacak diblokir"
+ },
+ "d_sYt": {
+  "message": "Iklan YouTube dilewati"
+ },
+ "d_sNag": {
+  "message": "Pop-up anti-adblock dihapus"
+ },
+ "d_sPop": {
+  "message": "Tab pop-up ditutup"
+ },
+ "d_last7": {
+  "message": "7 hari terakhir"
+ },
+ "d_active": {
+  "message": "Perlindungan aktif"
+ },
+ "d_since": {
+  "message": "Dihitung sejak $A1$. Diperbarui setiap menit.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_sinceNone": {
+  "message": "Statistik mulai dihitung saat Anda menjelajah. Diperbarui setiap menit."
+ },
+ "d_activeLine": {
+  "message": "$A1$ daftar filter aktif dengan $A2$ aturan pemblokiran · level: $A3$.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   },
+   "a2": {
+    "content": "$2"
+   },
+   "a3": {
+    "content": "$3"
+   }
+  }
+ },
+ "d_listDate": {
+  "message": "Daftar per $A1$.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_isOff": {
+  "message": "Perlindungan dinonaktifkan."
+ },
+ "d_fail": {
+  "message": "Tidak dapat diaktifkan: $A1$. Chrome membagi satu batas aturan untuk semua ekstensi, dan batas itu sudah penuh. Ini hampir selalu berarti ada pemblokir iklan lain yang terpasang: hapus di chrome://extensions, lalu mulai ulang browser. Sampai saat itu, SerenBlock memuat daftar iklan terlebih dahulu.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_master": {
+  "message": "Perlindungan SerenBlock"
+ },
+ "d_masterP": {
+  "message": "Sakelar utama untuk semuanya."
+ },
+ "d_level": {
+  "message": "Level pemfilteran"
+ },
+ "d_levelP": {
+  "message": "Level lebih tinggi menghapus lebih banyak, tetapi sedikit lebih berisiko merusak halaman."
+ },
+ "d_basic": {
+  "message": "Dasar"
+ },
+ "d_basicP": {
+  "message": "Hanya memblokir permintaan iklan dan pelacak. Tercepat, teraman."
+ },
+ "d_optimal": {
+  "message": "Optimal"
+ },
+ "d_rec": {
+  "message": "disarankan"
+ },
+ "d_optimalP": {
+  "message": "Menambahkan pembersihan khusus situs dan perbaikan anti-adblock."
+ },
+ "d_complete": {
+  "message": "Lengkap"
+ },
+ "d_completeP": {
+  "message": "Juga menyembunyikan sisa tempat iklan di semua situs."
+ },
+ "d_extras": {
+  "message": "Tambahan"
+ },
+ "d_x1": {
+  "message": "Lewati iklan video YouTube"
+ },
+ "d_x1p": {
+  "message": "Melompat ke akhir iklan video dan menekan Lewati untuk Anda."
+ },
+ "d_x2": {
+  "message": "Hapus pop-up “AdBlock terdeteksi”"
+ },
+ "d_x2p": {
+  "message": "Menghapus dinding anti-adblock dan membuka kembali gulir halaman."
+ },
+ "d_x3": {
+  "message": "Tutup tab iklan pop-up"
+ },
+ "d_x3p": {
+  "message": "Menutup tab baru yang dibuka oleh jaringan iklan pop-up yang dikenal."
+ },
+ "d_x4": {
+  "message": "Tutup ruang iklan kosong"
+ },
+ "d_x4p": {
+  "message": "Menghapus kotak kosong yang tersisa dari iklan yang diblokir."
+ },
+ "d_x5": {
+  "message": "Bisukan iklan Twitch"
+ },
+ "d_x5p": {
+  "message": "Iklan Twitch adalah bagian dari siaran dan tidak bisa dihapus. SerenBlock membisukan dan menutupinya."
+ },
+ "d_x6": {
+  "message": "Sembunyikan banner cookie"
+ },
+ "d_x6p": {
+  "message": "Menyembunyikan sebagian besar pop-up “terima cookie”. Beberapa situs mungkin memerlukannya agar berfungsi."
+ },
+ "d_x7": {
+  "message": "Tampilkan jumlah blokir di ikon"
+ },
+ "d_x7p": {
+  "message": "Angka kecil di ikon toolbar."
+ },
+ "d_keys": {
+  "message": "Pintasan keyboard"
+ },
+ "d_k1": {
+  "message": "jeda atau lanjutkan di situs saat ini"
+ },
+ "d_k2": {
+  "message": "pilih elemen untuk diblokir. Ubah pintasan di"
+ },
+ "d_budget": {
+  "message": "Chrome membatasi jumlah aturan yang dapat dipakai ekstensi. Sisa ruang: $A1$ aturan.",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_nRules": {
+  "message": "$A1$ aturan",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_limit": {
+  "message": "batas aturan tercapai"
+ },
+ "d_gAds": {
+  "message": "Iklan"
+ },
+ "d_gPrivacy": {
+  "message": "Privasi"
+ },
+ "d_gSecurity": {
+  "message": "Keamanan"
+ },
+ "d_gAnnoy": {
+  "message": "Gangguan (banner cookie, pop-up, widget)"
+ },
+ "d_gSocial": {
+  "message": "Media sosial"
+ },
+ "d_gRegional": {
+  "message": "Bahasa"
+ },
+ "d_dom": {
+  "message": "Domain diblokir"
+ },
+ "d_domP": {
+  "message": "Satu domain per baris. Semua permintaan ke domain ini diblokir di semua situs."
+ },
+ "d_save": {
+  "message": "Simpan"
+ },
+ "d_saved": {
+  "message": "Tersimpan ✓"
+ },
+ "d_hid": {
+  "message": "Elemen tersembunyi"
+ },
+ "d_hidP": {
+  "message": "Dibuat dengan “Blokir elemen”. Hapus aturan untuk menampilkan elemen itu lagi."
+ },
+ "d_hidNone": {
+  "message": "Belum ada. Klik kanan halaman → “Blokir elemen di halaman ini…”."
+ },
+ "d_remove": {
+  "message": "Hapus"
+ },
+ "d_sitesP": {
+  "message": "SerenBlock dijeda di situs-situs ini. Iklan ditampilkan di sana."
+ },
+ "d_addSite": {
+  "message": "Tambah situs"
+ },
+ "d_sitesNone": {
+  "message": "Belum ada situs yang diizinkan. SerenBlock aktif di semua situs."
+ },
+ "d_yt": {
+  "message": "Channel YouTube diizinkan"
+ },
+ "d_ytP": {
+  "message": "Iklan diputar di channel ini agar kreatornya tetap dibayar. Tambahkan dari popup saat menonton videonya."
+ },
+ "d_ytNone": {
+  "message": "Belum ada channel."
+ },
+ "d_modes": {
+  "message": "Situs dengan mode khusus"
+ },
+ "d_modesP": {
+  "message": "Diatur dari popup lewat “Iklan masih muncul” atau “Halaman tampak rusak”."
+ },
+ "d_modesNone": {
+  "message": "Tidak ada. Semua situs memakai level dari “Perlindungan”."
+ },
+ "d_strong": {
+  "message": "Mode terkuat"
+ },
+ "d_gentle": {
+  "message": "Mode ringan"
+ },
+ "d_exp": {
+  "message": "Ekspor / impor setelan"
+ },
+ "d_expP": {
+  "message": "Pindahkan daftar, aturan, dan situs diizinkan ke komputer lain."
+ },
+ "d_expB": {
+  "message": "Ekspor ke file"
+ },
+ "d_impB": {
+  "message": "Impor dari file"
+ },
+ "d_imported": {
+  "message": "Berhasil diimpor ✓"
+ },
+ "d_impFail": {
+  "message": "Gagal mengimpor: $A1$",
+  "placeholders": {
+   "a1": {
+    "content": "$1"
+   }
+  }
+ },
+ "d_reset": {
+  "message": "Reset"
+ },
+ "d_resetStats": {
+  "message": "Reset statistik"
+ },
+ "d_resetAll": {
+  "message": "Reset semua setelan"
+ },
+ "d_sure": {
+  "message": "Klik lagi untuk konfirmasi"
+ },
+ "d_ab1": {
+  "message": "Tanpa pelacakan. Tanpa pengumpulan data. Tanpa “iklan yang dapat diterima”. Tidak ada yang keluar dari browser Anda."
+ },
+ "d_ab2": {
+  "message": "SerenBlock tidak pernah menonaktifkan dirinya sendiri dan tidak pernah memasukkan pengiklan ke daftar putih. Anda selalu memegang kendali."
+ },
+ "d_cred": {
+  "message": "Kredit & lisensi"
+ },
+ "d_credP": {
+  "message": "SerenBlock adalah perangkat lunak gratis di bawah GNU GPL v3. Aturan pemblokiran berasal dari daftar filter komunitas, yang digunakan sesuai lisensinya masing-masing:"
+ },
+ "d_credF": {
+  "message": "Lihat LICENSE.txt dan THIRD-PARTY.txt di dalam folder ekstensi."
+ },
  "k_start": {
   "message": "Klik apa pun di halaman untuk memblokirnya."
  },
@@ -159,5 +532,20 @@
  },
  "k_cancel": {
   "message": "Batal (Esc)"
+ },
+ "d_theme": {
+  "message": "Tampilan"
+ },
+ "d_themeP": {
+  "message": "Warna popup dan halaman ini."
+ },
+ "d_dark": {
+  "message": "Gelap"
+ },
+ "d_light": {
+  "message": "Terang"
+ },
+ "d_auto": {
+  "message": "Ikuti sistem"
  }
 }
