@@ -40,7 +40,7 @@ FEATURES
 • Pause on any site with one click
 • Support creators: allow ads on the YouTube channels you choose
 • Mutes and covers Twitch ads while they play
-• Popup in 8 languages; settings in English and Hindi
+• Popup and settings in 8 languages
 • Element picker — right-click any leftover ad and hide it forever
 • Your own blocked-domain list
 • Statistics: blocked today, this week, all time

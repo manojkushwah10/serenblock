@@ -22,7 +22,7 @@ V2.3 ME KYA NAYA
 - Twitch: ad chalte hi mute + screen dhaki (ad hatta nahi)
 - 3 lists hatayi (licence), paywall rules hataye (store policy); ab 26 lists, 2,86,000+ rules
 - Naya look (manojkushwah.vercel.app jaisa): dark, light, system; naye icons; chart ke bars ab sahi oonchai ke
-- 8 bhashayein (popup), settings English + Hindi
+- 8 bhashayein (popup aur settings dono)
 - tools/live-test.mjs: asli sites par extension ke bina aur saath
 
 V2.2 ME KYA NAYA  (doosre ad blockers ke user reviews se)

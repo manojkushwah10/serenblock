@@ -15,7 +15,8 @@
 - **Element picker:** click anything left on a page to hide it for good.
 - **Links:** strips tracking parameters such as `utm_source`, `fbclid` and `gclid`.
 - **Three filtering levels**, per-site pause, your own blocked domains, statistics, and backup.
-- **Dark, light and system themes.** The popup is in 8 languages; settings are in English and Hindi.
+- **Dark, light and system themes**, in a calm teal design.
+- **8 languages:** English, Hindi, German, Spanish, French, Indonesian, Portuguese (Brazil) and Russian.
 
 | | |
 |---|---|
